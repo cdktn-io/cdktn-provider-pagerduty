@@ -4,7 +4,9 @@
 
 ### UserHandoffNotificationRule <a name="UserHandoffNotificationRule" id="@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule pagerduty_user_handoff_notification_rule}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule | pagerduty_user_handoff_notification_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRule.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the UserHandoffNotificationRul
 
 The id of the existing UserHandoffNotificationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -867,7 +869,7 @@ const userHandoffNotificationRuleConfig: userHandoffNotificationRule.UserHandoff
 | <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.notifyAdvanceInMinutes">notifyAdvanceInMinutes</a></code> | <code>number</code> | The number of minutes before the handoff to notify the user. Must be greater than or equal to 0. |
-| <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.userId">userId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#user_id UserHandoffNotificationRule#user_id}. |
+| <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.userId">userId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#user_id \| UserHandoffNotificationRule#user_id}. |
 | <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.contactMethod">contactMethod</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethod">UserHandoffNotificationRuleContactMethod</a>[]</code> | contact_method block. |
 | <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleConfig.property.handoffType">handoffType</a></code> | <code>string</code> | The type of handoff to notify for. Possible values are 'both', 'oncall', 'offcall'. |
 
@@ -953,7 +955,7 @@ public readonly notifyAdvanceInMinutes: number;
 
 The number of minutes before the handoff to notify the user. Must be greater than or equal to 0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#notify_advance_in_minutes UserHandoffNotificationRule#notify_advance_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#notify_advance_in_minutes | UserHandoffNotificationRule#notify_advance_in_minutes}
 
 ---
 
@@ -965,7 +967,7 @@ public readonly userId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#user_id UserHandoffNotificationRule#user_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#user_id | UserHandoffNotificationRule#user_id}.
 
 ---
 
@@ -979,7 +981,7 @@ public readonly contactMethod: IResolvable | UserHandoffNotificationRuleContactM
 
 contact_method block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#contact_method UserHandoffNotificationRule#contact_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#contact_method | UserHandoffNotificationRule#contact_method}
 
 ---
 
@@ -993,7 +995,7 @@ public readonly handoffType: string;
 
 The type of handoff to notify for. Possible values are 'both', 'oncall', 'offcall'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#handoff_type UserHandoffNotificationRule#handoff_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#handoff_type | UserHandoffNotificationRule#handoff_type}
 
 ---
 
@@ -1011,7 +1013,7 @@ const userHandoffNotificationRuleContactMethod: userHandoffNotificationRule.User
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethod.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#id UserHandoffNotificationRule#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethod.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#id \| UserHandoffNotificationRule#id}. |
 | <code><a href="#@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethod.property.type">type</a></code> | <code>string</code> | The type of contact method to notify for. Possible values are 'email_contact_method', 'email_contact_method_reference', 'phone_contact_method', 'phone_contact_method_reference', 'push_notification_contact_method', 'push_notification_contact_method_reference', 'sms_contact_method', 'sms_contact_method_reference'. |
 
 ---
@@ -1024,7 +1026,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#id UserHandoffNotificationRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#id | UserHandoffNotificationRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1041,13 +1043,15 @@ public readonly type: string;
 
 The type of contact method to notify for. Possible values are 'email_contact_method', 'email_contact_method_reference', 'phone_contact_method', 'phone_contact_method_reference', 'push_notification_contact_method', 'push_notification_contact_method_reference', 'sms_contact_method', 'sms_contact_method_reference'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#type UserHandoffNotificationRule#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/user_handoff_notification_rule#type | UserHandoffNotificationRule#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### UserHandoffNotificationRuleContactMethodList <a name="UserHandoffNotificationRuleContactMethodList" id="@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethodList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethodList.Initializer"></a>
 
@@ -1208,6 +1212,8 @@ public readonly internalValue: IResolvable | UserHandoffNotificationRuleContactM
 
 
 ### UserHandoffNotificationRuleContactMethodOutputReference <a name="UserHandoffNotificationRuleContactMethodOutputReference" id="@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethodOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.userHandoffNotificationRule.UserHandoffNotificationRuleContactMethodOutputReference.Initializer"></a>
 

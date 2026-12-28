@@ -4,7 +4,9 @@
 
 ### IncidentType <a name="IncidentType" id="@cdktn/provider-pagerduty.incidentType.IncidentType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type pagerduty_incident_type}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type | pagerduty_incident_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.incidentType.IncidentType.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the IncidentType to import.
 
 The id of the existing IncidentType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -886,11 +888,11 @@ const incidentTypeConfig: incidentType.IncidentTypeConfig = { ... }
 | <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#display_name IncidentType#display_name}. |
-| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#name IncidentType#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.parentType">parentType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#parent_type IncidentType#parent_type}. |
-| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#description IncidentType#description}. |
-| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#enabled IncidentType#enabled}. |
+| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#display_name \| IncidentType#display_name}. |
+| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#name \| IncidentType#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.parentType">parentType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#parent_type \| IncidentType#parent_type}. |
+| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#description \| IncidentType#description}. |
+| <code><a href="#@cdktn/provider-pagerduty.incidentType.IncidentTypeConfig.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#enabled \| IncidentType#enabled}. |
 
 ---
 
@@ -972,7 +974,7 @@ public readonly displayName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#display_name IncidentType#display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#display_name | IncidentType#display_name}.
 
 ---
 
@@ -984,7 +986,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#name IncidentType#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#name | IncidentType#name}.
 
 ---
 
@@ -996,7 +998,7 @@ public readonly parentType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#parent_type IncidentType#parent_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#parent_type | IncidentType#parent_type}.
 
 ---
 
@@ -1008,7 +1010,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#description IncidentType#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#description | IncidentType#description}.
 
 ---
 
@@ -1020,7 +1022,7 @@ public readonly enabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#enabled IncidentType#enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/incident_type#enabled | IncidentType#enabled}.
 
 ---
 

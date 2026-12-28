@@ -4,7 +4,9 @@
 
 ### ServiceCustomFieldValue <a name="ServiceCustomFieldValue" id="@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value pagerduty_service_custom_field_value}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value | pagerduty_service_custom_field_value}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValue.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The custom field values to set for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#custom_fields ServiceCustomFieldValue#custom_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#custom_fields | ServiceCustomFieldValue#custom_fields}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 The ID of the service to set custom field values for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#service_id ServiceCustomFieldValue#service_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#service_id | ServiceCustomFieldValue#service_id}
 
 ---
 
@@ -669,7 +671,7 @@ The construct id used in the generated config for the ServiceCustomFieldValue to
 
 The id of the existing ServiceCustomFieldValue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1035,7 +1037,7 @@ custom_fields: IResolvable | typing.List[ServiceCustomFieldValueCustomFields]
 
 The custom field values to set for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#custom_fields ServiceCustomFieldValue#custom_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#custom_fields | ServiceCustomFieldValue#custom_fields}
 
 ---
 
@@ -1049,7 +1051,7 @@ service_id: str
 
 The ID of the service to set custom field values for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#service_id ServiceCustomFieldValue#service_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#service_id | ServiceCustomFieldValue#service_id}
 
 ---
 
@@ -1071,9 +1073,9 @@ serviceCustomFieldValue.ServiceCustomFieldValueCustomFields(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFields.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#id ServiceCustomFieldValue#id}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFields.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#name ServiceCustomFieldValue#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFields.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#value ServiceCustomFieldValue#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFields.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#id \| ServiceCustomFieldValue#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFields.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#name \| ServiceCustomFieldValue#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFields.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#value \| ServiceCustomFieldValue#value}. |
 
 ---
 
@@ -1085,7 +1087,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#id ServiceCustomFieldValue#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#id | ServiceCustomFieldValue#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1100,7 +1102,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#name ServiceCustomFieldValue#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#name | ServiceCustomFieldValue#name}.
 
 ---
 
@@ -1112,13 +1114,15 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#value ServiceCustomFieldValue#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_custom_field_value#value | ServiceCustomFieldValue#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServiceCustomFieldValueCustomFieldsList <a name="ServiceCustomFieldValueCustomFieldsList" id="@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFieldsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFieldsList.Initializer"></a>
 
@@ -1289,6 +1293,8 @@ internal_value: IResolvable | typing.List[ServiceCustomFieldValueCustomFields]
 
 
 ### ServiceCustomFieldValueCustomFieldsOutputReference <a name="ServiceCustomFieldValueCustomFieldsOutputReference" id="@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceCustomFieldValue.ServiceCustomFieldValueCustomFieldsOutputReference.Initializer"></a>
 
