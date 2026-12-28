@@ -4,7 +4,9 @@
 
 ### EventOrchestrationGlobal <a name="EventOrchestrationGlobal" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global pagerduty_event_orchestration_global}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global | pagerduty_event_orchestration_global}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer"></a>
 
@@ -40,9 +42,9 @@ eventOrchestrationGlobal.EventOrchestrationGlobal(
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.catchAll">catch_all</a></code> | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAll">EventOrchestrationGlobalCatchAll</a></code> | catch_all block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.eventOrchestration">event_orchestration</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration EventOrchestrationGlobal#event_orchestration}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.eventOrchestration">event_orchestration</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration \| EventOrchestrationGlobal#event_orchestration}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.set">set</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSet">EventOrchestrationGlobalSet</a>]</code> | set block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobal.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id \| EventOrchestrationGlobal#id}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 catch_all block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#catch_all EventOrchestrationGlobal#catch_all}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#catch_all | EventOrchestrationGlobal#catch_all}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration EventOrchestrationGlobal#event_orchestration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration | EventOrchestrationGlobal#event_orchestration}.
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 set block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#set EventOrchestrationGlobal#set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#set | EventOrchestrationGlobal#set}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id | EventOrchestrationGlobal#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -580,7 +582,7 @@ def put_catch_all(
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#actions EventOrchestrationGlobal#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#actions | EventOrchestrationGlobal#actions}
 
 ---
 
@@ -718,7 +720,7 @@ The construct id used in the generated config for the EventOrchestrationGlobal t
 
 The id of the existing EventOrchestrationGlobal that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1031,7 +1033,7 @@ actions: EventOrchestrationGlobalCatchAllActions
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#actions EventOrchestrationGlobal#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#actions | EventOrchestrationGlobal#actions}
 
 ---
 
@@ -1063,18 +1065,18 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.annotate">annotate</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate EventOrchestrationGlobal#annotate}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.annotate">annotate</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate \| EventOrchestrationGlobal#annotate}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.automationAction">automation_action</a></code> | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction">EventOrchestrationGlobalCatchAllActionsAutomationAction</a></code> | automation_action block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.dropEvent">drop_event</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event EventOrchestrationGlobal#drop_event}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.escalationPolicy">escalation_policy</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy EventOrchestrationGlobal#escalation_policy}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.eventAction">event_action</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action EventOrchestrationGlobal#event_action}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.dropEvent">drop_event</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event \| EventOrchestrationGlobal#drop_event}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.escalationPolicy">escalation_policy</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy \| EventOrchestrationGlobal#escalation_policy}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.eventAction">event_action</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action \| EventOrchestrationGlobal#event_action}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.extraction">extraction</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction">EventOrchestrationGlobalCatchAllActionsExtraction</a>]</code> | extraction block. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.incidentCustomFieldUpdate">incident_custom_field_update</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdate">EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdate</a>]</code> | incident_custom_field_update block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.priority">priority</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority EventOrchestrationGlobal#priority}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.routeTo">route_to</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to EventOrchestrationGlobal#route_to}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.severity">severity</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity EventOrchestrationGlobal#severity}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.suppress">suppress</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress EventOrchestrationGlobal#suppress}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.suspend">suspend</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend EventOrchestrationGlobal#suspend}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.priority">priority</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority \| EventOrchestrationGlobal#priority}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.routeTo">route_to</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to \| EventOrchestrationGlobal#route_to}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.severity">severity</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity \| EventOrchestrationGlobal#severity}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.suppress">suppress</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress \| EventOrchestrationGlobal#suppress}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.suspend">suspend</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend \| EventOrchestrationGlobal#suspend}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActions.property.variable">variable</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable">EventOrchestrationGlobalCatchAllActionsVariable</a>]</code> | variable block. |
 
 ---
@@ -1087,7 +1089,7 @@ annotate: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate EventOrchestrationGlobal#annotate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate | EventOrchestrationGlobal#annotate}.
 
 ---
 
@@ -1101,7 +1103,7 @@ automation_action: EventOrchestrationGlobalCatchAllActionsAutomationAction
 
 automation_action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action EventOrchestrationGlobal#automation_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action | EventOrchestrationGlobal#automation_action}
 
 ---
 
@@ -1113,7 +1115,7 @@ drop_event: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event EventOrchestrationGlobal#drop_event}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event | EventOrchestrationGlobal#drop_event}.
 
 ---
 
@@ -1125,7 +1127,7 @@ escalation_policy: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy EventOrchestrationGlobal#escalation_policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy | EventOrchestrationGlobal#escalation_policy}.
 
 ---
 
@@ -1137,7 +1139,7 @@ event_action: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action EventOrchestrationGlobal#event_action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action | EventOrchestrationGlobal#event_action}.
 
 ---
 
@@ -1151,7 +1153,7 @@ extraction: IResolvable | typing.List[EventOrchestrationGlobalCatchAllActionsExt
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction EventOrchestrationGlobal#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction | EventOrchestrationGlobal#extraction}
 
 ---
 
@@ -1165,7 +1167,7 @@ incident_custom_field_update: IResolvable | typing.List[EventOrchestrationGlobal
 
 incident_custom_field_update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update EventOrchestrationGlobal#incident_custom_field_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update | EventOrchestrationGlobal#incident_custom_field_update}
 
 ---
 
@@ -1177,7 +1179,7 @@ priority: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority EventOrchestrationGlobal#priority}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority | EventOrchestrationGlobal#priority}.
 
 ---
 
@@ -1189,7 +1191,7 @@ route_to: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to EventOrchestrationGlobal#route_to}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to | EventOrchestrationGlobal#route_to}.
 
 ---
 
@@ -1201,7 +1203,7 @@ severity: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity EventOrchestrationGlobal#severity}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity | EventOrchestrationGlobal#severity}.
 
 ---
 
@@ -1213,7 +1215,7 @@ suppress: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress EventOrchestrationGlobal#suppress}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress | EventOrchestrationGlobal#suppress}.
 
 ---
 
@@ -1225,7 +1227,7 @@ suspend: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend EventOrchestrationGlobal#suspend}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend | EventOrchestrationGlobal#suspend}.
 
 ---
 
@@ -1239,7 +1241,7 @@ variable: IResolvable | typing.List[EventOrchestrationGlobalCatchAllActionsVaria
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable EventOrchestrationGlobal#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable | EventOrchestrationGlobal#variable}
 
 ---
 
@@ -1264,12 +1266,12 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.url">url</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url EventOrchestrationGlobal#url}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.autoSend">auto_send</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send EventOrchestrationGlobal#auto_send}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name \| EventOrchestrationGlobal#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.url">url</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url \| EventOrchestrationGlobal#url}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.autoSend">auto_send</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send \| EventOrchestrationGlobal#auto_send}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.header">header</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeader">EventOrchestrationGlobalCatchAllActionsAutomationActionHeader</a>]</code> | header block. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.parameter">parameter</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameter">EventOrchestrationGlobalCatchAllActionsAutomationActionParameter</a>]</code> | parameter block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.triggerTypes">trigger_types</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types EventOrchestrationGlobal#trigger_types}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction.property.triggerTypes">trigger_types</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types \| EventOrchestrationGlobal#trigger_types}. |
 
 ---
 
@@ -1281,7 +1283,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name | EventOrchestrationGlobal#name}.
 
 ---
 
@@ -1293,7 +1295,7 @@ url: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url EventOrchestrationGlobal#url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url | EventOrchestrationGlobal#url}.
 
 ---
 
@@ -1305,7 +1307,7 @@ auto_send: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send EventOrchestrationGlobal#auto_send}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send | EventOrchestrationGlobal#auto_send}.
 
 ---
 
@@ -1319,7 +1321,7 @@ header: IResolvable | typing.List[EventOrchestrationGlobalCatchAllActionsAutomat
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header EventOrchestrationGlobal#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header | EventOrchestrationGlobal#header}
 
 ---
 
@@ -1333,7 +1335,7 @@ parameter: IResolvable | typing.List[EventOrchestrationGlobalCatchAllActionsAuto
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter EventOrchestrationGlobal#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter | EventOrchestrationGlobal#parameter}
 
 ---
 
@@ -1345,7 +1347,7 @@ trigger_types: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types EventOrchestrationGlobal#trigger_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types | EventOrchestrationGlobal#trigger_types}.
 
 ---
 
@@ -1366,8 +1368,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeader.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeader.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeader.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key \| EventOrchestrationGlobal#key}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeader.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -1379,7 +1381,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key | EventOrchestrationGlobal#key}.
 
 ---
 
@@ -1391,7 +1393,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -1412,8 +1414,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationAction
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameter.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameter.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameter.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key \| EventOrchestrationGlobal#key}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameter.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -1425,7 +1427,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key | EventOrchestrationGlobal#key}.
 
 ---
 
@@ -1437,7 +1439,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -1460,10 +1462,10 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.target">target</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target EventOrchestrationGlobal#target}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.regex">regex</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex EventOrchestrationGlobal#regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.source">source</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source EventOrchestrationGlobal#source}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.template">template</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template EventOrchestrationGlobal#template}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.target">target</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target \| EventOrchestrationGlobal#target}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.regex">regex</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex \| EventOrchestrationGlobal#regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.source">source</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source \| EventOrchestrationGlobal#source}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtraction.property.template">template</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template \| EventOrchestrationGlobal#template}. |
 
 ---
 
@@ -1475,7 +1477,7 @@ target: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target EventOrchestrationGlobal#target}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target | EventOrchestrationGlobal#target}.
 
 ---
 
@@ -1487,7 +1489,7 @@ regex: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex EventOrchestrationGlobal#regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex | EventOrchestrationGlobal#regex}.
 
 ---
 
@@ -1499,7 +1501,7 @@ source: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source EventOrchestrationGlobal#source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source | EventOrchestrationGlobal#source}.
 
 ---
 
@@ -1511,7 +1513,7 @@ template: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template EventOrchestrationGlobal#template}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template | EventOrchestrationGlobal#template}.
 
 ---
 
@@ -1532,8 +1534,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFi
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdate.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdate.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdate.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id \| EventOrchestrationGlobal#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdate.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -1545,7 +1547,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id | EventOrchestrationGlobal#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1560,7 +1562,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -1583,10 +1585,10 @@ eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.path">path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path EventOrchestrationGlobal#path}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type EventOrchestrationGlobal#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name \| EventOrchestrationGlobal#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.path">path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path \| EventOrchestrationGlobal#path}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type \| EventOrchestrationGlobal#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariable.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -1598,7 +1600,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name | EventOrchestrationGlobal#name}.
 
 ---
 
@@ -1610,7 +1612,7 @@ path: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path EventOrchestrationGlobal#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path | EventOrchestrationGlobal#path}.
 
 ---
 
@@ -1622,7 +1624,7 @@ type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type EventOrchestrationGlobal#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type | EventOrchestrationGlobal#type}.
 
 ---
 
@@ -1634,7 +1636,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -1672,9 +1674,9 @@ eventOrchestrationGlobal.EventOrchestrationGlobalConfig(
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.catchAll">catch_all</a></code> | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAll">EventOrchestrationGlobalCatchAll</a></code> | catch_all block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.eventOrchestration">event_orchestration</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration EventOrchestrationGlobal#event_orchestration}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.eventOrchestration">event_orchestration</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration \| EventOrchestrationGlobal#event_orchestration}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.set">set</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSet">EventOrchestrationGlobalSet</a>]</code> | set block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id \| EventOrchestrationGlobal#id}. |
 
 ---
 
@@ -1758,7 +1760,7 @@ catch_all: EventOrchestrationGlobalCatchAll
 
 catch_all block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#catch_all EventOrchestrationGlobal#catch_all}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#catch_all | EventOrchestrationGlobal#catch_all}
 
 ---
 
@@ -1770,7 +1772,7 @@ event_orchestration: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration EventOrchestrationGlobal#event_orchestration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_orchestration | EventOrchestrationGlobal#event_orchestration}.
 
 ---
 
@@ -1784,7 +1786,7 @@ set: IResolvable | typing.List[EventOrchestrationGlobalSet]
 
 set block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#set EventOrchestrationGlobal#set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#set | EventOrchestrationGlobal#set}
 
 ---
 
@@ -1796,7 +1798,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id | EventOrchestrationGlobal#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1820,7 +1822,7 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSet(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSet.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSet.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id \| EventOrchestrationGlobal#id}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSet.property.rule">rule</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule">EventOrchestrationGlobalSetRule</a>]</code> | rule block. |
 
 ---
@@ -1833,7 +1835,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id | EventOrchestrationGlobal#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1850,7 +1852,7 @@ rule: IResolvable | typing.List[EventOrchestrationGlobalSetRule]
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#rule EventOrchestrationGlobal#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#rule | EventOrchestrationGlobal#rule}
 
 ---
 
@@ -1875,8 +1877,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRule(
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule.property.actions">actions</a></code> | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions">EventOrchestrationGlobalSetRuleActions</a></code> | actions block. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule.property.condition">condition</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleCondition">EventOrchestrationGlobalSetRuleCondition</a>]</code> | condition block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule.property.disabled">disabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#disabled EventOrchestrationGlobal#disabled}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule.property.label">label</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#label EventOrchestrationGlobal#label}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule.property.disabled">disabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#disabled \| EventOrchestrationGlobal#disabled}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRule.property.label">label</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#label \| EventOrchestrationGlobal#label}. |
 
 ---
 
@@ -1890,7 +1892,7 @@ actions: EventOrchestrationGlobalSetRuleActions
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#actions EventOrchestrationGlobal#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#actions | EventOrchestrationGlobal#actions}
 
 ---
 
@@ -1904,7 +1906,7 @@ condition: IResolvable | typing.List[EventOrchestrationGlobalSetRuleCondition]
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#condition EventOrchestrationGlobal#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#condition | EventOrchestrationGlobal#condition}
 
 ---
 
@@ -1916,7 +1918,7 @@ disabled: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#disabled EventOrchestrationGlobal#disabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#disabled | EventOrchestrationGlobal#disabled}.
 
 ---
 
@@ -1928,7 +1930,7 @@ label: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#label EventOrchestrationGlobal#label}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#label | EventOrchestrationGlobal#label}.
 
 ---
 
@@ -1960,18 +1962,18 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.annotate">annotate</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate EventOrchestrationGlobal#annotate}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.annotate">annotate</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate \| EventOrchestrationGlobal#annotate}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.automationAction">automation_action</a></code> | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction">EventOrchestrationGlobalSetRuleActionsAutomationAction</a></code> | automation_action block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.dropEvent">drop_event</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event EventOrchestrationGlobal#drop_event}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.escalationPolicy">escalation_policy</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy EventOrchestrationGlobal#escalation_policy}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.eventAction">event_action</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action EventOrchestrationGlobal#event_action}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.dropEvent">drop_event</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event \| EventOrchestrationGlobal#drop_event}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.escalationPolicy">escalation_policy</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy \| EventOrchestrationGlobal#escalation_policy}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.eventAction">event_action</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action \| EventOrchestrationGlobal#event_action}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.extraction">extraction</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction">EventOrchestrationGlobalSetRuleActionsExtraction</a>]</code> | extraction block. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.incidentCustomFieldUpdate">incident_custom_field_update</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdate">EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdate</a>]</code> | incident_custom_field_update block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.priority">priority</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority EventOrchestrationGlobal#priority}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.routeTo">route_to</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to EventOrchestrationGlobal#route_to}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.severity">severity</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity EventOrchestrationGlobal#severity}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.suppress">suppress</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress EventOrchestrationGlobal#suppress}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.suspend">suspend</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend EventOrchestrationGlobal#suspend}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.priority">priority</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority \| EventOrchestrationGlobal#priority}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.routeTo">route_to</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to \| EventOrchestrationGlobal#route_to}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.severity">severity</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity \| EventOrchestrationGlobal#severity}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.suppress">suppress</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress \| EventOrchestrationGlobal#suppress}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.suspend">suspend</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend \| EventOrchestrationGlobal#suspend}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActions.property.variable">variable</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable">EventOrchestrationGlobalSetRuleActionsVariable</a>]</code> | variable block. |
 
 ---
@@ -1984,7 +1986,7 @@ annotate: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate EventOrchestrationGlobal#annotate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate | EventOrchestrationGlobal#annotate}.
 
 ---
 
@@ -1998,7 +2000,7 @@ automation_action: EventOrchestrationGlobalSetRuleActionsAutomationAction
 
 automation_action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action EventOrchestrationGlobal#automation_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action | EventOrchestrationGlobal#automation_action}
 
 ---
 
@@ -2010,7 +2012,7 @@ drop_event: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event EventOrchestrationGlobal#drop_event}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event | EventOrchestrationGlobal#drop_event}.
 
 ---
 
@@ -2022,7 +2024,7 @@ escalation_policy: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy EventOrchestrationGlobal#escalation_policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy | EventOrchestrationGlobal#escalation_policy}.
 
 ---
 
@@ -2034,7 +2036,7 @@ event_action: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action EventOrchestrationGlobal#event_action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action | EventOrchestrationGlobal#event_action}.
 
 ---
 
@@ -2048,7 +2050,7 @@ extraction: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActionsExtr
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction EventOrchestrationGlobal#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction | EventOrchestrationGlobal#extraction}
 
 ---
 
@@ -2062,7 +2064,7 @@ incident_custom_field_update: IResolvable | typing.List[EventOrchestrationGlobal
 
 incident_custom_field_update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update EventOrchestrationGlobal#incident_custom_field_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update | EventOrchestrationGlobal#incident_custom_field_update}
 
 ---
 
@@ -2074,7 +2076,7 @@ priority: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority EventOrchestrationGlobal#priority}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority | EventOrchestrationGlobal#priority}.
 
 ---
 
@@ -2086,7 +2088,7 @@ route_to: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to EventOrchestrationGlobal#route_to}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to | EventOrchestrationGlobal#route_to}.
 
 ---
 
@@ -2098,7 +2100,7 @@ severity: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity EventOrchestrationGlobal#severity}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity | EventOrchestrationGlobal#severity}.
 
 ---
 
@@ -2110,7 +2112,7 @@ suppress: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress EventOrchestrationGlobal#suppress}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress | EventOrchestrationGlobal#suppress}.
 
 ---
 
@@ -2122,7 +2124,7 @@ suspend: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend EventOrchestrationGlobal#suspend}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend | EventOrchestrationGlobal#suspend}.
 
 ---
 
@@ -2136,7 +2138,7 @@ variable: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActionsVariab
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable EventOrchestrationGlobal#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable | EventOrchestrationGlobal#variable}
 
 ---
 
@@ -2161,12 +2163,12 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.url">url</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url EventOrchestrationGlobal#url}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.autoSend">auto_send</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send EventOrchestrationGlobal#auto_send}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name \| EventOrchestrationGlobal#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.url">url</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url \| EventOrchestrationGlobal#url}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.autoSend">auto_send</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send \| EventOrchestrationGlobal#auto_send}. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.header">header</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeader">EventOrchestrationGlobalSetRuleActionsAutomationActionHeader</a>]</code> | header block. |
 | <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.parameter">parameter</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameter">EventOrchestrationGlobalSetRuleActionsAutomationActionParameter</a>]</code> | parameter block. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.triggerTypes">trigger_types</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types EventOrchestrationGlobal#trigger_types}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationAction.property.triggerTypes">trigger_types</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types \| EventOrchestrationGlobal#trigger_types}. |
 
 ---
 
@@ -2178,7 +2180,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name | EventOrchestrationGlobal#name}.
 
 ---
 
@@ -2190,7 +2192,7 @@ url: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url EventOrchestrationGlobal#url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url | EventOrchestrationGlobal#url}.
 
 ---
 
@@ -2202,7 +2204,7 @@ auto_send: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send EventOrchestrationGlobal#auto_send}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send | EventOrchestrationGlobal#auto_send}.
 
 ---
 
@@ -2216,7 +2218,7 @@ header: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActionsAutomati
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header EventOrchestrationGlobal#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header | EventOrchestrationGlobal#header}
 
 ---
 
@@ -2230,7 +2232,7 @@ parameter: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActionsAutom
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter EventOrchestrationGlobal#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter | EventOrchestrationGlobal#parameter}
 
 ---
 
@@ -2242,7 +2244,7 @@ trigger_types: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types EventOrchestrationGlobal#trigger_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types | EventOrchestrationGlobal#trigger_types}.
 
 ---
 
@@ -2263,8 +2265,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionH
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeader.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeader.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeader.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key \| EventOrchestrationGlobal#key}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeader.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -2276,7 +2278,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key | EventOrchestrationGlobal#key}.
 
 ---
 
@@ -2288,7 +2290,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -2309,8 +2311,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionP
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameter.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameter.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameter.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key \| EventOrchestrationGlobal#key}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameter.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -2322,7 +2324,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key EventOrchestrationGlobal#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#key | EventOrchestrationGlobal#key}.
 
 ---
 
@@ -2334,7 +2336,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -2357,10 +2359,10 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.target">target</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target EventOrchestrationGlobal#target}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.regex">regex</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex EventOrchestrationGlobal#regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.source">source</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source EventOrchestrationGlobal#source}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.template">template</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template EventOrchestrationGlobal#template}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.target">target</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target \| EventOrchestrationGlobal#target}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.regex">regex</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex \| EventOrchestrationGlobal#regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.source">source</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source \| EventOrchestrationGlobal#source}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtraction.property.template">template</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template \| EventOrchestrationGlobal#template}. |
 
 ---
 
@@ -2372,7 +2374,7 @@ target: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target EventOrchestrationGlobal#target}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#target | EventOrchestrationGlobal#target}.
 
 ---
 
@@ -2384,7 +2386,7 @@ regex: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex EventOrchestrationGlobal#regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#regex | EventOrchestrationGlobal#regex}.
 
 ---
 
@@ -2396,7 +2398,7 @@ source: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source EventOrchestrationGlobal#source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#source | EventOrchestrationGlobal#source}.
 
 ---
 
@@ -2408,7 +2410,7 @@ template: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template EventOrchestrationGlobal#template}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#template | EventOrchestrationGlobal#template}.
 
 ---
 
@@ -2429,8 +2431,8 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFie
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdate.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdate.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdate.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id \| EventOrchestrationGlobal#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdate.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -2442,7 +2444,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id EventOrchestrationGlobal#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#id | EventOrchestrationGlobal#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2457,7 +2459,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -2480,10 +2482,10 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.path">path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path EventOrchestrationGlobal#path}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type EventOrchestrationGlobal#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name \| EventOrchestrationGlobal#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.path">path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path \| EventOrchestrationGlobal#path}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type \| EventOrchestrationGlobal#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariable.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value \| EventOrchestrationGlobal#value}. |
 
 ---
 
@@ -2495,7 +2497,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name | EventOrchestrationGlobal#name}.
 
 ---
 
@@ -2507,7 +2509,7 @@ path: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path EventOrchestrationGlobal#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#path | EventOrchestrationGlobal#path}.
 
 ---
 
@@ -2519,7 +2521,7 @@ type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type EventOrchestrationGlobal#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#type | EventOrchestrationGlobal#type}.
 
 ---
 
@@ -2531,7 +2533,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value EventOrchestrationGlobal#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#value | EventOrchestrationGlobal#value}.
 
 ---
 
@@ -2551,7 +2553,7 @@ eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleCondition(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#expression EventOrchestrationGlobal#expression}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#expression \| EventOrchestrationGlobal#expression}. |
 
 ---
 
@@ -2563,13 +2565,15 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#expression EventOrchestrationGlobal#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#expression | EventOrchestrationGlobal#expression}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderList <a name="EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderList.Initializer"></a>
 
@@ -2740,6 +2744,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalCatchAllAction
 
 
 ### EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderOutputReference <a name="EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionHeaderOutputReference.Initializer"></a>
 
@@ -3078,6 +3084,8 @@ internal_value: IResolvable | EventOrchestrationGlobalCatchAllActionsAutomationA
 
 
 ### EventOrchestrationGlobalCatchAllActionsAutomationActionOutputReference <a name="EventOrchestrationGlobalCatchAllActionsAutomationActionOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionOutputReference.Initializer"></a>
 
@@ -3543,6 +3551,8 @@ internal_value: EventOrchestrationGlobalCatchAllActionsAutomationAction
 
 ### EventOrchestrationGlobalCatchAllActionsAutomationActionParameterList <a name="EventOrchestrationGlobalCatchAllActionsAutomationActionParameterList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameterList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameterList.Initializer"></a>
 
 ```python
@@ -3712,6 +3722,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalCatchAllAction
 
 
 ### EventOrchestrationGlobalCatchAllActionsAutomationActionParameterOutputReference <a name="EventOrchestrationGlobalCatchAllActionsAutomationActionParameterOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsAutomationActionParameterOutputReference.Initializer"></a>
 
@@ -4051,6 +4063,8 @@ internal_value: IResolvable | EventOrchestrationGlobalCatchAllActionsAutomationA
 
 ### EventOrchestrationGlobalCatchAllActionsExtractionList <a name="EventOrchestrationGlobalCatchAllActionsExtractionList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtractionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtractionList.Initializer"></a>
 
 ```python
@@ -4220,6 +4234,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalCatchAllAction
 
 
 ### EventOrchestrationGlobalCatchAllActionsExtractionOutputReference <a name="EventOrchestrationGlobalCatchAllActionsExtractionOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtractionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsExtractionOutputReference.Initializer"></a>
 
@@ -4624,6 +4640,8 @@ internal_value: IResolvable | EventOrchestrationGlobalCatchAllActionsExtraction
 
 ### EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateList <a name="EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateList.Initializer"></a>
 
 ```python
@@ -4793,6 +4811,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalCatchAllAction
 
 
 ### EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateOutputReference <a name="EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsIncidentCustomFieldUpdateOutputReference.Initializer"></a>
 
@@ -5132,6 +5152,8 @@ internal_value: IResolvable | EventOrchestrationGlobalCatchAllActionsIncidentCus
 
 ### EventOrchestrationGlobalCatchAllActionsOutputReference <a name="EventOrchestrationGlobalCatchAllActionsOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsOutputReference.Initializer"></a>
 
 ```python
@@ -5392,7 +5414,7 @@ def put_automation_action(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name | EventOrchestrationGlobal#name}.
 
 ---
 
@@ -5400,7 +5422,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url EventOrchestrationGlobal#url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url | EventOrchestrationGlobal#url}.
 
 ---
 
@@ -5408,7 +5430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send EventOrchestrationGlobal#auto_send}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send | EventOrchestrationGlobal#auto_send}.
 
 ---
 
@@ -5418,7 +5440,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header EventOrchestrationGlobal#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header | EventOrchestrationGlobal#header}
 
 ---
 
@@ -5428,7 +5450,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter EventOrchestrationGlobal#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter | EventOrchestrationGlobal#parameter}
 
 ---
 
@@ -5436,7 +5458,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types EventOrchestrationGlobal#trigger_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types | EventOrchestrationGlobal#trigger_types}.
 
 ---
 
@@ -5894,6 +5916,8 @@ internal_value: EventOrchestrationGlobalCatchAllActions
 
 ### EventOrchestrationGlobalCatchAllActionsVariableList <a name="EventOrchestrationGlobalCatchAllActionsVariableList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariableList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariableList.Initializer"></a>
 
 ```python
@@ -6063,6 +6087,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalCatchAllAction
 
 
 ### EventOrchestrationGlobalCatchAllActionsVariableOutputReference <a name="EventOrchestrationGlobalCatchAllActionsVariableOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariableOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllActionsVariableOutputReference.Initializer"></a>
 
@@ -6446,6 +6472,8 @@ internal_value: IResolvable | EventOrchestrationGlobalCatchAllActionsVariable
 
 ### EventOrchestrationGlobalCatchAllOutputReference <a name="EventOrchestrationGlobalCatchAllOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalCatchAllOutputReference.Initializer"></a>
 
 ```python
@@ -6697,7 +6725,7 @@ def put_actions(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate EventOrchestrationGlobal#annotate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate | EventOrchestrationGlobal#annotate}.
 
 ---
 
@@ -6707,7 +6735,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 automation_action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action EventOrchestrationGlobal#automation_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action | EventOrchestrationGlobal#automation_action}
 
 ---
 
@@ -6715,7 +6743,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event EventOrchestrationGlobal#drop_event}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event | EventOrchestrationGlobal#drop_event}.
 
 ---
 
@@ -6723,7 +6751,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy EventOrchestrationGlobal#escalation_policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy | EventOrchestrationGlobal#escalation_policy}.
 
 ---
 
@@ -6731,7 +6759,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action EventOrchestrationGlobal#event_action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action | EventOrchestrationGlobal#event_action}.
 
 ---
 
@@ -6741,7 +6769,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction EventOrchestrationGlobal#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction | EventOrchestrationGlobal#extraction}
 
 ---
 
@@ -6751,7 +6779,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 incident_custom_field_update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update EventOrchestrationGlobal#incident_custom_field_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update | EventOrchestrationGlobal#incident_custom_field_update}
 
 ---
 
@@ -6759,7 +6787,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority EventOrchestrationGlobal#priority}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority | EventOrchestrationGlobal#priority}.
 
 ---
 
@@ -6767,7 +6795,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to EventOrchestrationGlobal#route_to}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to | EventOrchestrationGlobal#route_to}.
 
 ---
 
@@ -6775,7 +6803,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity EventOrchestrationGlobal#severity}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity | EventOrchestrationGlobal#severity}.
 
 ---
 
@@ -6783,7 +6811,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress EventOrchestrationGlobal#suppress}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress | EventOrchestrationGlobal#suppress}.
 
 ---
 
@@ -6791,7 +6819,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend EventOrchestrationGlobal#suspend}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend | EventOrchestrationGlobal#suspend}.
 
 ---
 
@@ -6801,7 +6829,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable EventOrchestrationGlobal#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable | EventOrchestrationGlobal#variable}
 
 ---
 
@@ -6874,6 +6902,8 @@ internal_value: EventOrchestrationGlobalCatchAll
 
 
 ### EventOrchestrationGlobalSetList <a name="EventOrchestrationGlobalSetList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetList.Initializer"></a>
 
@@ -7044,6 +7074,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSet]
 
 
 ### EventOrchestrationGlobalSetOutputReference <a name="EventOrchestrationGlobalSetOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetOutputReference.Initializer"></a>
 
@@ -7405,6 +7437,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSet
 
 ### EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderList <a name="EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderList.Initializer"></a>
 
 ```python
@@ -7574,6 +7608,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActions
 
 
 ### EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderOutputReference <a name="EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionHeaderOutputReference.Initializer"></a>
 
@@ -7912,6 +7948,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSetRuleActionsAutomationAc
 
 
 ### EventOrchestrationGlobalSetRuleActionsAutomationActionOutputReference <a name="EventOrchestrationGlobalSetRuleActionsAutomationActionOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionOutputReference.Initializer"></a>
 
@@ -8377,6 +8415,8 @@ internal_value: EventOrchestrationGlobalSetRuleActionsAutomationAction
 
 ### EventOrchestrationGlobalSetRuleActionsAutomationActionParameterList <a name="EventOrchestrationGlobalSetRuleActionsAutomationActionParameterList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameterList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameterList.Initializer"></a>
 
 ```python
@@ -8546,6 +8586,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActions
 
 
 ### EventOrchestrationGlobalSetRuleActionsAutomationActionParameterOutputReference <a name="EventOrchestrationGlobalSetRuleActionsAutomationActionParameterOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsAutomationActionParameterOutputReference.Initializer"></a>
 
@@ -8885,6 +8927,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSetRuleActionsAutomationAc
 
 ### EventOrchestrationGlobalSetRuleActionsExtractionList <a name="EventOrchestrationGlobalSetRuleActionsExtractionList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtractionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtractionList.Initializer"></a>
 
 ```python
@@ -9054,6 +9098,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActions
 
 
 ### EventOrchestrationGlobalSetRuleActionsExtractionOutputReference <a name="EventOrchestrationGlobalSetRuleActionsExtractionOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtractionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsExtractionOutputReference.Initializer"></a>
 
@@ -9458,6 +9504,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSetRuleActionsExtraction
 
 ### EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateList <a name="EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateList.Initializer"></a>
 
 ```python
@@ -9627,6 +9675,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActions
 
 
 ### EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateOutputReference <a name="EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsIncidentCustomFieldUpdateOutputReference.Initializer"></a>
 
@@ -9966,6 +10016,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSetRuleActionsIncidentCust
 
 ### EventOrchestrationGlobalSetRuleActionsOutputReference <a name="EventOrchestrationGlobalSetRuleActionsOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsOutputReference.Initializer"></a>
 
 ```python
@@ -10226,7 +10278,7 @@ def put_automation_action(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name EventOrchestrationGlobal#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#name | EventOrchestrationGlobal#name}.
 
 ---
 
@@ -10234,7 +10286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url EventOrchestrationGlobal#url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#url | EventOrchestrationGlobal#url}.
 
 ---
 
@@ -10242,7 +10294,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send EventOrchestrationGlobal#auto_send}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#auto_send | EventOrchestrationGlobal#auto_send}.
 
 ---
 
@@ -10252,7 +10304,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header EventOrchestrationGlobal#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#header | EventOrchestrationGlobal#header}
 
 ---
 
@@ -10262,7 +10314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter EventOrchestrationGlobal#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#parameter | EventOrchestrationGlobal#parameter}
 
 ---
 
@@ -10270,7 +10322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types EventOrchestrationGlobal#trigger_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#trigger_types | EventOrchestrationGlobal#trigger_types}.
 
 ---
 
@@ -10728,6 +10780,8 @@ internal_value: EventOrchestrationGlobalSetRuleActions
 
 ### EventOrchestrationGlobalSetRuleActionsVariableList <a name="EventOrchestrationGlobalSetRuleActionsVariableList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariableList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariableList.Initializer"></a>
 
 ```python
@@ -10897,6 +10951,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRuleActions
 
 
 ### EventOrchestrationGlobalSetRuleActionsVariableOutputReference <a name="EventOrchestrationGlobalSetRuleActionsVariableOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariableOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleActionsVariableOutputReference.Initializer"></a>
 
@@ -11280,6 +11336,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSetRuleActionsVariable
 
 ### EventOrchestrationGlobalSetRuleConditionList <a name="EventOrchestrationGlobalSetRuleConditionList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleConditionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleConditionList.Initializer"></a>
 
 ```python
@@ -11449,6 +11507,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRuleConditi
 
 
 ### EventOrchestrationGlobalSetRuleConditionOutputReference <a name="EventOrchestrationGlobalSetRuleConditionOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleConditionOutputReference.Initializer"></a>
 
@@ -11766,6 +11826,8 @@ internal_value: IResolvable | EventOrchestrationGlobalSetRuleCondition
 
 ### EventOrchestrationGlobalSetRuleList <a name="EventOrchestrationGlobalSetRuleList" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleList.Initializer"></a>
 
 ```python
@@ -11935,6 +11997,8 @@ internal_value: IResolvable | typing.List[EventOrchestrationGlobalSetRule]
 
 
 ### EventOrchestrationGlobalSetRuleOutputReference <a name="EventOrchestrationGlobalSetRuleOutputReference" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventOrchestrationGlobal.EventOrchestrationGlobalSetRuleOutputReference.Initializer"></a>
 
@@ -12211,7 +12275,7 @@ def put_actions(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate EventOrchestrationGlobal#annotate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#annotate | EventOrchestrationGlobal#annotate}.
 
 ---
 
@@ -12221,7 +12285,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 automation_action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action EventOrchestrationGlobal#automation_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#automation_action | EventOrchestrationGlobal#automation_action}
 
 ---
 
@@ -12229,7 +12293,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event EventOrchestrationGlobal#drop_event}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#drop_event | EventOrchestrationGlobal#drop_event}.
 
 ---
 
@@ -12237,7 +12301,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy EventOrchestrationGlobal#escalation_policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#escalation_policy | EventOrchestrationGlobal#escalation_policy}.
 
 ---
 
@@ -12245,7 +12309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action EventOrchestrationGlobal#event_action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#event_action | EventOrchestrationGlobal#event_action}.
 
 ---
 
@@ -12255,7 +12319,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction EventOrchestrationGlobal#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#extraction | EventOrchestrationGlobal#extraction}
 
 ---
 
@@ -12265,7 +12329,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 incident_custom_field_update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update EventOrchestrationGlobal#incident_custom_field_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#incident_custom_field_update | EventOrchestrationGlobal#incident_custom_field_update}
 
 ---
 
@@ -12273,7 +12337,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority EventOrchestrationGlobal#priority}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#priority | EventOrchestrationGlobal#priority}.
 
 ---
 
@@ -12281,7 +12345,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to EventOrchestrationGlobal#route_to}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#route_to | EventOrchestrationGlobal#route_to}.
 
 ---
 
@@ -12289,7 +12353,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity EventOrchestrationGlobal#severity}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#severity | EventOrchestrationGlobal#severity}.
 
 ---
 
@@ -12297,7 +12361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress EventOrchestrationGlobal#suppress}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suppress | EventOrchestrationGlobal#suppress}.
 
 ---
 
@@ -12305,7 +12369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend EventOrchestrationGlobal#suspend}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#suspend | EventOrchestrationGlobal#suspend}.
 
 ---
 
@@ -12315,7 +12379,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable EventOrchestrationGlobal#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_orchestration_global#variable | EventOrchestrationGlobal#variable}
 
 ---
 

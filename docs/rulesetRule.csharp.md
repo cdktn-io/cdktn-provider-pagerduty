@@ -4,7 +4,9 @@
 
 ### RulesetRule <a name="RulesetRule" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule pagerduty_ruleset_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule | pagerduty_ruleset_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRule.Initializer"></a>
 
@@ -632,7 +634,7 @@ The construct id used in the generated config for the RulesetRule to import.
 
 The id of the existing RulesetRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1069,7 +1071,7 @@ public IResolvable|RulesetRuleActionsAnnotate[] Annotate { get; set; }
 
 annotate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#annotate RulesetRule#annotate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#annotate | RulesetRule#annotate}
 
 ---
 
@@ -1083,7 +1085,7 @@ public IResolvable|RulesetRuleActionsEventAction[] EventAction { get; set; }
 
 event_action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#event_action RulesetRule#event_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#event_action | RulesetRule#event_action}
 
 ---
 
@@ -1097,7 +1099,7 @@ public IResolvable|RulesetRuleActionsExtractions[] Extractions { get; set; }
 
 extractions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#extractions RulesetRule#extractions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#extractions | RulesetRule#extractions}
 
 ---
 
@@ -1111,7 +1113,7 @@ public IResolvable|RulesetRuleActionsPriority[] Priority { get; set; }
 
 priority block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#priority RulesetRule#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#priority | RulesetRule#priority}
 
 ---
 
@@ -1125,7 +1127,7 @@ public IResolvable|RulesetRuleActionsRoute[] Route { get; set; }
 
 route block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#route RulesetRule#route}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#route | RulesetRule#route}
 
 ---
 
@@ -1139,7 +1141,7 @@ public IResolvable|RulesetRuleActionsSeverity[] Severity { get; set; }
 
 severity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#severity RulesetRule#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#severity | RulesetRule#severity}
 
 ---
 
@@ -1153,7 +1155,7 @@ public IResolvable|RulesetRuleActionsSuppress[] Suppress { get; set; }
 
 suppress block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#suppress RulesetRule#suppress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#suppress | RulesetRule#suppress}
 
 ---
 
@@ -1167,7 +1169,7 @@ public IResolvable|RulesetRuleActionsSuspend[] Suspend { get; set; }
 
 suspend block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#suspend RulesetRule#suspend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#suspend | RulesetRule#suspend}
 
 ---
 
@@ -1187,7 +1189,7 @@ new RulesetRuleActionsAnnotate {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsAnnotate.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsAnnotate.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1199,7 +1201,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1219,7 +1221,7 @@ new RulesetRuleActionsEventAction {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsEventAction.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsEventAction.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1231,7 +1233,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1254,10 +1256,10 @@ new RulesetRuleActionsExtractions {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.regex">Regex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#regex RulesetRule#regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.source">Source</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#source RulesetRule#source}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.target">Target</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#target RulesetRule#target}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.template">Template</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#template RulesetRule#template}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.regex">Regex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#regex \| RulesetRule#regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.source">Source</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#source \| RulesetRule#source}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.target">Target</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#target \| RulesetRule#target}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractions.property.template">Template</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#template \| RulesetRule#template}. |
 
 ---
 
@@ -1269,7 +1271,7 @@ public string Regex { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#regex RulesetRule#regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#regex | RulesetRule#regex}.
 
 ---
 
@@ -1281,7 +1283,7 @@ public string Source { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#source RulesetRule#source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#source | RulesetRule#source}.
 
 ---
 
@@ -1293,7 +1295,7 @@ public string Target { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#target RulesetRule#target}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#target | RulesetRule#target}.
 
 ---
 
@@ -1305,7 +1307,7 @@ public string Template { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#template RulesetRule#template}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#template | RulesetRule#template}.
 
 ---
 
@@ -1325,7 +1327,7 @@ new RulesetRuleActionsPriority {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsPriority.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsPriority.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1337,7 +1339,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1357,7 +1359,7 @@ new RulesetRuleActionsRoute {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsRoute.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsRoute.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1369,7 +1371,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1389,7 +1391,7 @@ new RulesetRuleActionsSeverity {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSeverity.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSeverity.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1401,7 +1403,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1424,10 +1426,10 @@ new RulesetRuleActionsSuppress {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.thresholdTimeAmount">ThresholdTimeAmount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_amount RulesetRule#threshold_time_amount}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.thresholdTimeUnit">ThresholdTimeUnit</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_unit RulesetRule#threshold_time_unit}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.thresholdValue">ThresholdValue</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_value RulesetRule#threshold_value}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.value">Value</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.thresholdTimeAmount">ThresholdTimeAmount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_amount \| RulesetRule#threshold_time_amount}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.thresholdTimeUnit">ThresholdTimeUnit</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_unit \| RulesetRule#threshold_time_unit}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.thresholdValue">ThresholdValue</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_value \| RulesetRule#threshold_value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppress.property.value">Value</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1439,7 +1441,7 @@ public double ThresholdTimeAmount { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_amount RulesetRule#threshold_time_amount}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_amount | RulesetRule#threshold_time_amount}.
 
 ---
 
@@ -1451,7 +1453,7 @@ public string ThresholdTimeUnit { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_unit RulesetRule#threshold_time_unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_time_unit | RulesetRule#threshold_time_unit}.
 
 ---
 
@@ -1463,7 +1465,7 @@ public double ThresholdValue { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_value RulesetRule#threshold_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#threshold_value | RulesetRule#threshold_value}.
 
 ---
 
@@ -1475,7 +1477,7 @@ public bool|IResolvable Value { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1495,7 +1497,7 @@ new RulesetRuleActionsSuspend {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuspend.property.value">Value</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuspend.property.value">Value</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1507,7 +1509,7 @@ public double Value { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1528,7 +1530,7 @@ new RulesetRuleConditions {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditions.property.operator">Operator</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator RulesetRule#operator}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditions.property.operator">Operator</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator \| RulesetRule#operator}. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditions.property.subconditions">Subconditions</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditions">RulesetRuleConditionsSubconditions</a>[]</code> | subconditions block. |
 
 ---
@@ -1541,7 +1543,7 @@ public string Operator { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator RulesetRule#operator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator | RulesetRule#operator}.
 
 ---
 
@@ -1555,7 +1557,7 @@ public IResolvable|RulesetRuleConditionsSubconditions[] Subconditions { get; set
 
 subconditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#subconditions RulesetRule#subconditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#subconditions | RulesetRule#subconditions}
 
 ---
 
@@ -1576,7 +1578,7 @@ new RulesetRuleConditionsSubconditions {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditions.property.operator">Operator</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator RulesetRule#operator}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditions.property.operator">Operator</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator \| RulesetRule#operator}. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditions.property.parameter">Parameter</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameter">RulesetRuleConditionsSubconditionsParameter</a>[]</code> | parameter block. |
 
 ---
@@ -1589,7 +1591,7 @@ public string Operator { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator RulesetRule#operator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#operator | RulesetRule#operator}.
 
 ---
 
@@ -1603,7 +1605,7 @@ public IResolvable|RulesetRuleConditionsSubconditionsParameter[] Parameter { get
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#parameter RulesetRule#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#parameter | RulesetRule#parameter}
 
 ---
 
@@ -1624,8 +1626,8 @@ new RulesetRuleConditionsSubconditionsParameter {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameter.property.path">Path</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path RulesetRule#path}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameter.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameter.property.path">Path</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path \| RulesetRule#path}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameter.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -1637,7 +1639,7 @@ public string Path { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path RulesetRule#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path | RulesetRule#path}.
 
 ---
 
@@ -1649,7 +1651,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
@@ -1691,13 +1693,13 @@ new RulesetRuleConfig {
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.ruleset">Ruleset</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#ruleset RulesetRule#ruleset}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.ruleset">Ruleset</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#ruleset \| RulesetRule#ruleset}. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.actions">Actions</a></code> | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActions">RulesetRuleActions</a></code> | actions block. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.catchAll">CatchAll</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#catch_all RulesetRule#catch_all}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.catchAll">CatchAll</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#catch_all \| RulesetRule#catch_all}. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.conditions">Conditions</a></code> | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditions">RulesetRuleConditions</a></code> | conditions block. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.disabled">Disabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#disabled RulesetRule#disabled}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#id RulesetRule#id}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.position">Position</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#position RulesetRule#position}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.disabled">Disabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#disabled \| RulesetRule#disabled}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#id \| RulesetRule#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.position">Position</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#position \| RulesetRule#position}. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.timeFrame">TimeFrame</a></code> | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrame">RulesetRuleTimeFrame</a></code> | time_frame block. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConfig.property.variable">Variable</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariable">RulesetRuleVariable</a>[]</code> | variable block. |
 
@@ -1781,7 +1783,7 @@ public string Ruleset { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#ruleset RulesetRule#ruleset}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#ruleset | RulesetRule#ruleset}.
 
 ---
 
@@ -1795,7 +1797,7 @@ public RulesetRuleActions Actions { get; set; }
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#actions RulesetRule#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#actions | RulesetRule#actions}
 
 ---
 
@@ -1807,7 +1809,7 @@ public bool|IResolvable CatchAll { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#catch_all RulesetRule#catch_all}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#catch_all | RulesetRule#catch_all}.
 
 ---
 
@@ -1821,7 +1823,7 @@ public RulesetRuleConditions Conditions { get; set; }
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#conditions RulesetRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#conditions | RulesetRule#conditions}
 
 ---
 
@@ -1833,7 +1835,7 @@ public bool|IResolvable Disabled { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#disabled RulesetRule#disabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#disabled | RulesetRule#disabled}.
 
 ---
 
@@ -1845,7 +1847,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#id RulesetRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#id | RulesetRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1860,7 +1862,7 @@ public double Position { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#position RulesetRule#position}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#position | RulesetRule#position}.
 
 ---
 
@@ -1874,7 +1876,7 @@ public RulesetRuleTimeFrame TimeFrame { get; set; }
 
 time_frame block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#time_frame RulesetRule#time_frame}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#time_frame | RulesetRule#time_frame}
 
 ---
 
@@ -1888,7 +1890,7 @@ public IResolvable|RulesetRuleVariable[] Variable { get; set; }
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#variable RulesetRule#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#variable | RulesetRule#variable}
 
 ---
 
@@ -1924,7 +1926,7 @@ public IResolvable|RulesetRuleTimeFrameActiveBetween[] ActiveBetween { get; set;
 
 active_between block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#active_between RulesetRule#active_between}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#active_between | RulesetRule#active_between}
 
 ---
 
@@ -1938,7 +1940,7 @@ public IResolvable|RulesetRuleTimeFrameScheduledWeekly[] ScheduledWeekly { get; 
 
 scheduled_weekly block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#scheduled_weekly RulesetRule#scheduled_weekly}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#scheduled_weekly | RulesetRule#scheduled_weekly}
 
 ---
 
@@ -1959,8 +1961,8 @@ new RulesetRuleTimeFrameActiveBetween {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetween.property.endTime">EndTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#end_time RulesetRule#end_time}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetween.property.startTime">StartTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time RulesetRule#start_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetween.property.endTime">EndTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#end_time \| RulesetRule#end_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetween.property.startTime">StartTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time \| RulesetRule#start_time}. |
 
 ---
 
@@ -1972,7 +1974,7 @@ public double EndTime { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#end_time RulesetRule#end_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#end_time | RulesetRule#end_time}.
 
 ---
 
@@ -1984,7 +1986,7 @@ public double StartTime { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time RulesetRule#start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time | RulesetRule#start_time}.
 
 ---
 
@@ -2007,10 +2009,10 @@ new RulesetRuleTimeFrameScheduledWeekly {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.duration">Duration</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#duration RulesetRule#duration}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.startTime">StartTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time RulesetRule#start_time}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.timezone">Timezone</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#timezone RulesetRule#timezone}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.weekdays">Weekdays</a></code> | <code>double[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#weekdays RulesetRule#weekdays}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.duration">Duration</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#duration \| RulesetRule#duration}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.startTime">StartTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time \| RulesetRule#start_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.timezone">Timezone</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#timezone \| RulesetRule#timezone}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeekly.property.weekdays">Weekdays</a></code> | <code>double[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#weekdays \| RulesetRule#weekdays}. |
 
 ---
 
@@ -2022,7 +2024,7 @@ public double Duration { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#duration RulesetRule#duration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#duration | RulesetRule#duration}.
 
 ---
 
@@ -2034,7 +2036,7 @@ public double StartTime { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time RulesetRule#start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#start_time | RulesetRule#start_time}.
 
 ---
 
@@ -2046,7 +2048,7 @@ public string Timezone { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#timezone RulesetRule#timezone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#timezone | RulesetRule#timezone}.
 
 ---
 
@@ -2058,7 +2060,7 @@ public double[] Weekdays { get; set; }
 
 - *Type:* double[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#weekdays RulesetRule#weekdays}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#weekdays | RulesetRule#weekdays}.
 
 ---
 
@@ -2080,9 +2082,9 @@ new RulesetRuleVariable {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariable.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#name RulesetRule#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariable.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#name \| RulesetRule#name}. |
 | <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariable.property.parameters">Parameters</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParameters">RulesetRuleVariableParameters</a>[]</code> | parameters block. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariable.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#type RulesetRule#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariable.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#type \| RulesetRule#type}. |
 
 ---
 
@@ -2094,7 +2096,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#name RulesetRule#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#name | RulesetRule#name}.
 
 ---
 
@@ -2108,7 +2110,7 @@ public IResolvable|RulesetRuleVariableParameters[] Parameters { get; set; }
 
 parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#parameters RulesetRule#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#parameters | RulesetRule#parameters}
 
 ---
 
@@ -2120,7 +2122,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#type RulesetRule#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#type | RulesetRule#type}.
 
 ---
 
@@ -2141,8 +2143,8 @@ new RulesetRuleVariableParameters {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParameters.property.path">Path</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path RulesetRule#path}. |
-| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParameters.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParameters.property.path">Path</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path \| RulesetRule#path}. |
+| <code><a href="#@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParameters.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value \| RulesetRule#value}. |
 
 ---
 
@@ -2154,7 +2156,7 @@ public string Path { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path RulesetRule#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#path | RulesetRule#path}.
 
 ---
 
@@ -2166,13 +2168,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value RulesetRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/ruleset_rule#value | RulesetRule#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RulesetRuleActionsAnnotateList <a name="RulesetRuleActionsAnnotateList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsAnnotateList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsAnnotateList.Initializer"></a>
 
@@ -2333,6 +2337,8 @@ public IResolvable|RulesetRuleActionsAnnotate[] InternalValue { get; }
 
 
 ### RulesetRuleActionsAnnotateOutputReference <a name="RulesetRuleActionsAnnotateOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsAnnotateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsAnnotateOutputReference.Initializer"></a>
 
@@ -2630,6 +2636,8 @@ public IResolvable|RulesetRuleActionsAnnotate InternalValue { get; }
 
 ### RulesetRuleActionsEventActionList <a name="RulesetRuleActionsEventActionList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsEventActionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsEventActionList.Initializer"></a>
 
 ```csharp
@@ -2789,6 +2797,8 @@ public IResolvable|RulesetRuleActionsEventAction[] InternalValue { get; }
 
 
 ### RulesetRuleActionsEventActionOutputReference <a name="RulesetRuleActionsEventActionOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsEventActionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsEventActionOutputReference.Initializer"></a>
 
@@ -3086,6 +3096,8 @@ public IResolvable|RulesetRuleActionsEventAction InternalValue { get; }
 
 ### RulesetRuleActionsExtractionsList <a name="RulesetRuleActionsExtractionsList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractionsList.Initializer"></a>
 
 ```csharp
@@ -3245,6 +3257,8 @@ public IResolvable|RulesetRuleActionsExtractions[] InternalValue { get; }
 
 
 ### RulesetRuleActionsExtractionsOutputReference <a name="RulesetRuleActionsExtractionsOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsExtractionsOutputReference.Initializer"></a>
 
@@ -3628,6 +3642,8 @@ public IResolvable|RulesetRuleActionsExtractions InternalValue { get; }
 
 
 ### RulesetRuleActionsOutputReference <a name="RulesetRuleActionsOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsOutputReference.Initializer"></a>
 
@@ -4214,6 +4230,8 @@ public RulesetRuleActions InternalValue { get; }
 
 ### RulesetRuleActionsPriorityList <a name="RulesetRuleActionsPriorityList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsPriorityList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsPriorityList.Initializer"></a>
 
 ```csharp
@@ -4373,6 +4391,8 @@ public IResolvable|RulesetRuleActionsPriority[] InternalValue { get; }
 
 
 ### RulesetRuleActionsPriorityOutputReference <a name="RulesetRuleActionsPriorityOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsPriorityOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsPriorityOutputReference.Initializer"></a>
 
@@ -4670,6 +4690,8 @@ public IResolvable|RulesetRuleActionsPriority InternalValue { get; }
 
 ### RulesetRuleActionsRouteList <a name="RulesetRuleActionsRouteList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsRouteList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsRouteList.Initializer"></a>
 
 ```csharp
@@ -4829,6 +4851,8 @@ public IResolvable|RulesetRuleActionsRoute[] InternalValue { get; }
 
 
 ### RulesetRuleActionsRouteOutputReference <a name="RulesetRuleActionsRouteOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsRouteOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsRouteOutputReference.Initializer"></a>
 
@@ -5126,6 +5150,8 @@ public IResolvable|RulesetRuleActionsRoute InternalValue { get; }
 
 ### RulesetRuleActionsSeverityList <a name="RulesetRuleActionsSeverityList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSeverityList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSeverityList.Initializer"></a>
 
 ```csharp
@@ -5285,6 +5311,8 @@ public IResolvable|RulesetRuleActionsSeverity[] InternalValue { get; }
 
 
 ### RulesetRuleActionsSeverityOutputReference <a name="RulesetRuleActionsSeverityOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSeverityOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSeverityOutputReference.Initializer"></a>
 
@@ -5582,6 +5610,8 @@ public IResolvable|RulesetRuleActionsSeverity InternalValue { get; }
 
 ### RulesetRuleActionsSuppressList <a name="RulesetRuleActionsSuppressList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppressList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppressList.Initializer"></a>
 
 ```csharp
@@ -5741,6 +5771,8 @@ public IResolvable|RulesetRuleActionsSuppress[] InternalValue { get; }
 
 
 ### RulesetRuleActionsSuppressOutputReference <a name="RulesetRuleActionsSuppressOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppressOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuppressOutputReference.Initializer"></a>
 
@@ -6125,6 +6157,8 @@ public IResolvable|RulesetRuleActionsSuppress InternalValue { get; }
 
 ### RulesetRuleActionsSuspendList <a name="RulesetRuleActionsSuspendList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuspendList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuspendList.Initializer"></a>
 
 ```csharp
@@ -6284,6 +6318,8 @@ public IResolvable|RulesetRuleActionsSuspend[] InternalValue { get; }
 
 
 ### RulesetRuleActionsSuspendOutputReference <a name="RulesetRuleActionsSuspendOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuspendOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleActionsSuspendOutputReference.Initializer"></a>
 
@@ -6580,6 +6616,8 @@ public IResolvable|RulesetRuleActionsSuspend InternalValue { get; }
 
 
 ### RulesetRuleConditionsOutputReference <a name="RulesetRuleConditionsOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsOutputReference.Initializer"></a>
 
@@ -6901,6 +6939,8 @@ public RulesetRuleConditions InternalValue { get; }
 
 ### RulesetRuleConditionsSubconditionsList <a name="RulesetRuleConditionsSubconditionsList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsList.Initializer"></a>
 
 ```csharp
@@ -7060,6 +7100,8 @@ public IResolvable|RulesetRuleConditionsSubconditions[] InternalValue { get; }
 
 
 ### RulesetRuleConditionsSubconditionsOutputReference <a name="RulesetRuleConditionsSubconditionsOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsOutputReference.Initializer"></a>
 
@@ -7399,6 +7441,8 @@ public IResolvable|RulesetRuleConditionsSubconditions InternalValue { get; }
 
 ### RulesetRuleConditionsSubconditionsParameterList <a name="RulesetRuleConditionsSubconditionsParameterList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameterList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameterList.Initializer"></a>
 
 ```csharp
@@ -7558,6 +7602,8 @@ public IResolvable|RulesetRuleConditionsSubconditionsParameter[] InternalValue {
 
 
 ### RulesetRuleConditionsSubconditionsParameterOutputReference <a name="RulesetRuleConditionsSubconditionsParameterOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleConditionsSubconditionsParameterOutputReference.Initializer"></a>
 
@@ -7884,6 +7930,8 @@ public IResolvable|RulesetRuleConditionsSubconditionsParameter InternalValue { g
 
 ### RulesetRuleTimeFrameActiveBetweenList <a name="RulesetRuleTimeFrameActiveBetweenList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetweenList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetweenList.Initializer"></a>
 
 ```csharp
@@ -8043,6 +8091,8 @@ public IResolvable|RulesetRuleTimeFrameActiveBetween[] InternalValue { get; }
 
 
 ### RulesetRuleTimeFrameActiveBetweenOutputReference <a name="RulesetRuleTimeFrameActiveBetweenOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetweenOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameActiveBetweenOutputReference.Initializer"></a>
 
@@ -8368,6 +8418,8 @@ public IResolvable|RulesetRuleTimeFrameActiveBetween InternalValue { get; }
 
 
 ### RulesetRuleTimeFrameOutputReference <a name="RulesetRuleTimeFrameOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameOutputReference.Initializer"></a>
 
@@ -8702,6 +8754,8 @@ public RulesetRuleTimeFrame InternalValue { get; }
 
 ### RulesetRuleTimeFrameScheduledWeeklyList <a name="RulesetRuleTimeFrameScheduledWeeklyList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeeklyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeeklyList.Initializer"></a>
 
 ```csharp
@@ -8861,6 +8915,8 @@ public IResolvable|RulesetRuleTimeFrameScheduledWeekly[] InternalValue { get; }
 
 
 ### RulesetRuleTimeFrameScheduledWeeklyOutputReference <a name="RulesetRuleTimeFrameScheduledWeeklyOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeeklyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleTimeFrameScheduledWeeklyOutputReference.Initializer"></a>
 
@@ -9245,6 +9301,8 @@ public IResolvable|RulesetRuleTimeFrameScheduledWeekly InternalValue { get; }
 
 ### RulesetRuleVariableList <a name="RulesetRuleVariableList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableList.Initializer"></a>
 
 ```csharp
@@ -9404,6 +9462,8 @@ public IResolvable|RulesetRuleVariable[] InternalValue { get; }
 
 
 ### RulesetRuleVariableOutputReference <a name="RulesetRuleVariableOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableOutputReference.Initializer"></a>
 
@@ -9772,6 +9832,8 @@ public IResolvable|RulesetRuleVariable InternalValue { get; }
 
 ### RulesetRuleVariableParametersList <a name="RulesetRuleVariableParametersList" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParametersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParametersList.Initializer"></a>
 
 ```csharp
@@ -9931,6 +9993,8 @@ public IResolvable|RulesetRuleVariableParameters[] InternalValue { get; }
 
 
 ### RulesetRuleVariableParametersOutputReference <a name="RulesetRuleVariableParametersOutputReference" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.rulesetRule.RulesetRuleVariableParametersOutputReference.Initializer"></a>
 

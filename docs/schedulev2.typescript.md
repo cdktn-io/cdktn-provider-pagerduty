@@ -4,7 +4,9 @@
 
 ### Schedulev2 <a name="Schedulev2" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2 pagerduty_schedulev2}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2 | pagerduty_schedulev2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the Schedulev2 to import.
 
 The id of the existing Schedulev2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -983,7 +985,7 @@ public readonly name: string;
 
 The name of the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#name Schedulev2#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#name | Schedulev2#name}
 
 ---
 
@@ -997,7 +999,7 @@ public readonly timeZone: string;
 
 The time zone of the schedule (IANA format, e.g. 'America/New_York').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#time_zone Schedulev2#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#time_zone | Schedulev2#time_zone}
 
 ---
 
@@ -1011,7 +1013,7 @@ public readonly description: string;
 
 A description of the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#description Schedulev2#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#description | Schedulev2#description}
 
 ---
 
@@ -1025,7 +1027,7 @@ public readonly rotation: IResolvable | Schedulev2Rotation[];
 
 rotation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#rotation Schedulev2#rotation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#rotation | Schedulev2#rotation}
 
 ---
 
@@ -1039,7 +1041,7 @@ public readonly teams: string[];
 
 List of team IDs to associate with this schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#teams Schedulev2#teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#teams | Schedulev2#teams}
 
 ---
 
@@ -1071,7 +1073,7 @@ public readonly event: IResolvable | Schedulev2RotationEvent[];
 
 event block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#event Schedulev2#event}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#event | Schedulev2#event}
 
 ---
 
@@ -1111,7 +1113,7 @@ When this event configuration starts producing shifts (ISO-8601 UTC).
 
 Must be a future time; the API will adjust past times to the current time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#effective_since Schedulev2#effective_since}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#effective_since | Schedulev2#effective_since}
 
 ---
 
@@ -1125,7 +1127,7 @@ public readonly endTime: string;
 
 The shift end time with timezone offset (ISO-8601 format, e.g. '2024-01-01T17:00:00-05:00').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#end_time Schedulev2#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#end_time | Schedulev2#end_time}
 
 ---
 
@@ -1139,7 +1141,7 @@ public readonly name: string;
 
 The name of the event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#name Schedulev2#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#name | Schedulev2#name}
 
 ---
 
@@ -1153,7 +1155,7 @@ public readonly recurrence: string[];
 
 List of RRULE strings defining the recurrence pattern (RFC 5545, e.g. 'RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#recurrence Schedulev2#recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#recurrence | Schedulev2#recurrence}
 
 ---
 
@@ -1167,7 +1169,7 @@ public readonly startTime: string;
 
 The shift start time with timezone offset (ISO-8601 format, e.g. '2024-01-01T09:00:00-05:00').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#start_time Schedulev2#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#start_time | Schedulev2#start_time}
 
 ---
 
@@ -1181,7 +1183,7 @@ public readonly assignmentStrategy: IResolvable | Schedulev2RotationEventAssignm
 
 assignment_strategy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#assignment_strategy Schedulev2#assignment_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#assignment_strategy | Schedulev2#assignment_strategy}
 
 ---
 
@@ -1195,7 +1197,7 @@ public readonly effectiveUntil: string;
 
 When this event configuration stops producing shifts (ISO-8601 UTC). Null or omitted means indefinite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#effective_until Schedulev2#effective_until}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#effective_until | Schedulev2#effective_until}
 
 ---
 
@@ -1229,7 +1231,7 @@ public readonly type: string;
 
 The assignment strategy type. Use 'rotating_member_assignment_strategy' for user-based rotation, or 'every_member_assignment_strategy' for all-hands coverage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#type Schedulev2#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#type | Schedulev2#type}
 
 ---
 
@@ -1243,7 +1245,7 @@ public readonly member: IResolvable | Schedulev2RotationEventAssignmentStrategyM
 
 member block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#member Schedulev2#member}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#member | Schedulev2#member}
 
 ---
 
@@ -1257,7 +1259,7 @@ public readonly shiftsPerMember: number;
 
 Number of shifts per member per recurrence cycle. Defaults to 1 for 'rotating_member_assignment_strategy' when not set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#shifts_per_member Schedulev2#shifts_per_member}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#shifts_per_member | Schedulev2#shifts_per_member}
 
 ---
 
@@ -1290,7 +1292,7 @@ public readonly type: string;
 
 The member type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#type Schedulev2#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#type | Schedulev2#type}
 
 ---
 
@@ -1304,13 +1306,15 @@ public readonly userId: string;
 
 The obfuscated user ID. Required when type is 'user_member'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#user_id Schedulev2#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/schedulev2#user_id | Schedulev2#user_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Schedulev2RotationEventAssignmentStrategyList <a name="Schedulev2RotationEventAssignmentStrategyList" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyList.Initializer"></a>
 
@@ -1472,6 +1476,8 @@ public readonly internalValue: IResolvable | Schedulev2RotationEventAssignmentSt
 
 ### Schedulev2RotationEventAssignmentStrategyMemberList <a name="Schedulev2RotationEventAssignmentStrategyMemberList" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyMemberList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyMemberList.Initializer"></a>
 
 ```typescript
@@ -1631,6 +1637,8 @@ public readonly internalValue: IResolvable | Schedulev2RotationEventAssignmentSt
 
 
 ### Schedulev2RotationEventAssignmentStrategyMemberOutputReference <a name="Schedulev2RotationEventAssignmentStrategyMemberOutputReference" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyMemberOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyMemberOutputReference.Initializer"></a>
 
@@ -1949,6 +1957,8 @@ public readonly internalValue: IResolvable | Schedulev2RotationEventAssignmentSt
 
 
 ### Schedulev2RotationEventAssignmentStrategyOutputReference <a name="Schedulev2RotationEventAssignmentStrategyOutputReference" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventAssignmentStrategyOutputReference.Initializer"></a>
 
@@ -2310,6 +2320,8 @@ public readonly internalValue: IResolvable | Schedulev2RotationEventAssignmentSt
 
 ### Schedulev2RotationEventList <a name="Schedulev2RotationEventList" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventList.Initializer"></a>
 
 ```typescript
@@ -2469,6 +2481,8 @@ public readonly internalValue: IResolvable | Schedulev2RotationEvent[];
 
 
 ### Schedulev2RotationEventOutputReference <a name="Schedulev2RotationEventOutputReference" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationEventOutputReference.Initializer"></a>
 
@@ -2929,6 +2943,8 @@ public readonly internalValue: IResolvable | Schedulev2RotationEvent;
 
 ### Schedulev2RotationList <a name="Schedulev2RotationList" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationList.Initializer"></a>
 
 ```typescript
@@ -3088,6 +3104,8 @@ public readonly internalValue: IResolvable | Schedulev2Rotation[];
 
 
 ### Schedulev2RotationOutputReference <a name="Schedulev2RotationOutputReference" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.schedulev2.Schedulev2RotationOutputReference.Initializer"></a>
 

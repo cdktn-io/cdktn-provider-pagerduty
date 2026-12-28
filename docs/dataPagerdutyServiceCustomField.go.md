@@ -4,7 +4,9 @@
 
 ### DataPagerdutyServiceCustomField <a name="DataPagerdutyServiceCustomField" id="@cdktn/provider-pagerduty.dataPagerdutyServiceCustomField.DataPagerdutyServiceCustomField"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/data-sources/service_custom_field pagerduty_service_custom_field}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/data-sources/service_custom_field | pagerduty_service_custom_field}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.dataPagerdutyServiceCustomField.DataPagerdutyServiceCustomField.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataPagerdutyServiceCustom
 
 The id of the existing DataPagerdutyServiceCustomField that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/data-sources/service_custom_field#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/data-sources/service_custom_field#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +854,7 @@ DisplayName *string
 
 The human-readable name of the field. This must be unique across an account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/data-sources/service_custom_field#display_name DataPagerdutyServiceCustomField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/data-sources/service_custom_field#display_name | DataPagerdutyServiceCustomField#display_name}
 
 ---
 
@@ -872,6 +874,8 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/datapagerd
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataPagerdutyServiceCustomFieldFieldOptionsList <a name="DataPagerdutyServiceCustomFieldFieldOptionsList" id="@cdktn/provider-pagerduty.dataPagerdutyServiceCustomField.DataPagerdutyServiceCustomFieldFieldOptionsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.dataPagerdutyServiceCustomField.DataPagerdutyServiceCustomFieldFieldOptionsList.Initializer"></a>
 
@@ -1021,6 +1025,8 @@ func Fqn() *string
 
 
 ### DataPagerdutyServiceCustomFieldFieldOptionsOutputReference <a name="DataPagerdutyServiceCustomFieldFieldOptionsOutputReference" id="@cdktn/provider-pagerduty.dataPagerdutyServiceCustomField.DataPagerdutyServiceCustomFieldFieldOptionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.dataPagerdutyServiceCustomField.DataPagerdutyServiceCustomFieldFieldOptionsOutputReference.Initializer"></a>
 

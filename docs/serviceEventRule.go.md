@@ -4,7 +4,9 @@
 
 ### ServiceEventRule <a name="ServiceEventRule" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule pagerduty_service_event_rule}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule | pagerduty_service_event_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRule.Initializer"></a>
 
@@ -625,7 +627,7 @@ The construct id used in the generated config for the ServiceEventRule to import
 
 The id of the existing ServiceEventRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1038,7 +1040,7 @@ Annotate interface{}
 
 annotate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#annotate ServiceEventRule#annotate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#annotate | ServiceEventRule#annotate}
 
 ---
 
@@ -1052,7 +1054,7 @@ EventAction interface{}
 
 event_action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#event_action ServiceEventRule#event_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#event_action | ServiceEventRule#event_action}
 
 ---
 
@@ -1066,7 +1068,7 @@ Extractions interface{}
 
 extractions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#extractions ServiceEventRule#extractions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#extractions | ServiceEventRule#extractions}
 
 ---
 
@@ -1080,7 +1082,7 @@ Priority interface{}
 
 priority block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#priority ServiceEventRule#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#priority | ServiceEventRule#priority}
 
 ---
 
@@ -1094,7 +1096,7 @@ Severity interface{}
 
 severity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#severity ServiceEventRule#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#severity | ServiceEventRule#severity}
 
 ---
 
@@ -1108,7 +1110,7 @@ Suppress interface{}
 
 suppress block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#suppress ServiceEventRule#suppress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#suppress | ServiceEventRule#suppress}
 
 ---
 
@@ -1122,7 +1124,7 @@ Suspend interface{}
 
 suspend block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#suspend ServiceEventRule#suspend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#suspend | ServiceEventRule#suspend}
 
 ---
 
@@ -1142,7 +1144,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsAnnotate.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsAnnotate.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1154,7 +1156,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1174,7 +1176,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsEventAction.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsEventAction.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1186,7 +1188,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1209,10 +1211,10 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.regex">Regex</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#regex ServiceEventRule#regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.source">Source</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#source ServiceEventRule#source}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.target">Target</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#target ServiceEventRule#target}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.template">Template</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#template ServiceEventRule#template}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.regex">Regex</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#regex \| ServiceEventRule#regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.source">Source</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#source \| ServiceEventRule#source}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.target">Target</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#target \| ServiceEventRule#target}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractions.property.template">Template</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#template \| ServiceEventRule#template}. |
 
 ---
 
@@ -1224,7 +1226,7 @@ Regex *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#regex ServiceEventRule#regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#regex | ServiceEventRule#regex}.
 
 ---
 
@@ -1236,7 +1238,7 @@ Source *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#source ServiceEventRule#source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#source | ServiceEventRule#source}.
 
 ---
 
@@ -1248,7 +1250,7 @@ Target *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#target ServiceEventRule#target}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#target | ServiceEventRule#target}.
 
 ---
 
@@ -1260,7 +1262,7 @@ Template *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#template ServiceEventRule#template}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#template | ServiceEventRule#template}.
 
 ---
 
@@ -1280,7 +1282,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsPriority.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsPriority.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1292,7 +1294,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1312,7 +1314,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSeverity.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSeverity.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1324,7 +1326,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1347,10 +1349,10 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.thresholdTimeAmount">ThresholdTimeAmount</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_amount ServiceEventRule#threshold_time_amount}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.thresholdTimeUnit">ThresholdTimeUnit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_unit ServiceEventRule#threshold_time_unit}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.thresholdValue">ThresholdValue</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_value ServiceEventRule#threshold_value}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.value">Value</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.thresholdTimeAmount">ThresholdTimeAmount</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_amount \| ServiceEventRule#threshold_time_amount}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.thresholdTimeUnit">ThresholdTimeUnit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_unit \| ServiceEventRule#threshold_time_unit}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.thresholdValue">ThresholdValue</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_value \| ServiceEventRule#threshold_value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppress.property.value">Value</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1362,7 +1364,7 @@ ThresholdTimeAmount *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_amount ServiceEventRule#threshold_time_amount}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_amount | ServiceEventRule#threshold_time_amount}.
 
 ---
 
@@ -1374,7 +1376,7 @@ ThresholdTimeUnit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_unit ServiceEventRule#threshold_time_unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_time_unit | ServiceEventRule#threshold_time_unit}.
 
 ---
 
@@ -1386,7 +1388,7 @@ ThresholdValue *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_value ServiceEventRule#threshold_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#threshold_value | ServiceEventRule#threshold_value}.
 
 ---
 
@@ -1398,7 +1400,7 @@ Value interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1418,7 +1420,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuspend.property.value">Value</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuspend.property.value">Value</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1430,7 +1432,7 @@ Value *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1451,7 +1453,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditions.property.operator">Operator</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator ServiceEventRule#operator}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditions.property.operator">Operator</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator \| ServiceEventRule#operator}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditions.property.subconditions">Subconditions</a></code> | <code>interface{}</code> | subconditions block. |
 
 ---
@@ -1464,7 +1466,7 @@ Operator *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator ServiceEventRule#operator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator | ServiceEventRule#operator}.
 
 ---
 
@@ -1478,7 +1480,7 @@ Subconditions interface{}
 
 subconditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#subconditions ServiceEventRule#subconditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#subconditions | ServiceEventRule#subconditions}
 
 ---
 
@@ -1499,7 +1501,7 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditions.property.operator">Operator</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator ServiceEventRule#operator}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditions.property.operator">Operator</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator \| ServiceEventRule#operator}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditions.property.parameter">Parameter</a></code> | <code>interface{}</code> | parameter block. |
 
 ---
@@ -1512,7 +1514,7 @@ Operator *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator ServiceEventRule#operator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#operator | ServiceEventRule#operator}.
 
 ---
 
@@ -1526,7 +1528,7 @@ Parameter interface{}
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#parameter ServiceEventRule#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#parameter | ServiceEventRule#parameter}
 
 ---
 
@@ -1547,8 +1549,8 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameter.property.path">Path</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path ServiceEventRule#path}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameter.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameter.property.path">Path</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path \| ServiceEventRule#path}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameter.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -1560,7 +1562,7 @@ Path *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path ServiceEventRule#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path | ServiceEventRule#path}.
 
 ---
 
@@ -1572,7 +1574,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
@@ -1613,12 +1615,12 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.service">Service</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#service ServiceEventRule#service}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.service">Service</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#service \| ServiceEventRule#service}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.actions">Actions</a></code> | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActions">ServiceEventRuleActions</a></code> | actions block. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.conditions">Conditions</a></code> | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditions">ServiceEventRuleConditions</a></code> | conditions block. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.disabled">Disabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#disabled ServiceEventRule#disabled}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#id ServiceEventRule#id}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.position">Position</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#position ServiceEventRule#position}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.disabled">Disabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#disabled \| ServiceEventRule#disabled}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#id \| ServiceEventRule#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.position">Position</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#position \| ServiceEventRule#position}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.timeFrame">TimeFrame</a></code> | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrame">ServiceEventRuleTimeFrame</a></code> | time_frame block. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConfig.property.variable">Variable</a></code> | <code>interface{}</code> | variable block. |
 
@@ -1702,7 +1704,7 @@ Service *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#service ServiceEventRule#service}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#service | ServiceEventRule#service}.
 
 ---
 
@@ -1716,7 +1718,7 @@ Actions ServiceEventRuleActions
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#actions ServiceEventRule#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#actions | ServiceEventRule#actions}
 
 ---
 
@@ -1730,7 +1732,7 @@ Conditions ServiceEventRuleConditions
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#conditions ServiceEventRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#conditions | ServiceEventRule#conditions}
 
 ---
 
@@ -1742,7 +1744,7 @@ Disabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#disabled ServiceEventRule#disabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#disabled | ServiceEventRule#disabled}.
 
 ---
 
@@ -1754,7 +1756,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#id ServiceEventRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#id | ServiceEventRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1769,7 +1771,7 @@ Position *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#position ServiceEventRule#position}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#position | ServiceEventRule#position}.
 
 ---
 
@@ -1783,7 +1785,7 @@ TimeFrame ServiceEventRuleTimeFrame
 
 time_frame block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#time_frame ServiceEventRule#time_frame}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#time_frame | ServiceEventRule#time_frame}
 
 ---
 
@@ -1797,7 +1799,7 @@ Variable interface{}
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#variable ServiceEventRule#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#variable | ServiceEventRule#variable}
 
 ---
 
@@ -1833,7 +1835,7 @@ ActiveBetween interface{}
 
 active_between block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#active_between ServiceEventRule#active_between}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#active_between | ServiceEventRule#active_between}
 
 ---
 
@@ -1847,7 +1849,7 @@ ScheduledWeekly interface{}
 
 scheduled_weekly block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#scheduled_weekly ServiceEventRule#scheduled_weekly}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#scheduled_weekly | ServiceEventRule#scheduled_weekly}
 
 ---
 
@@ -1868,8 +1870,8 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetween.property.endTime">EndTime</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#end_time ServiceEventRule#end_time}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetween.property.startTime">StartTime</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time ServiceEventRule#start_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetween.property.endTime">EndTime</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#end_time \| ServiceEventRule#end_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetween.property.startTime">StartTime</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time \| ServiceEventRule#start_time}. |
 
 ---
 
@@ -1881,7 +1883,7 @@ EndTime *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#end_time ServiceEventRule#end_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#end_time | ServiceEventRule#end_time}.
 
 ---
 
@@ -1893,7 +1895,7 @@ StartTime *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time ServiceEventRule#start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time | ServiceEventRule#start_time}.
 
 ---
 
@@ -1916,10 +1918,10 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.duration">Duration</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#duration ServiceEventRule#duration}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.startTime">StartTime</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time ServiceEventRule#start_time}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.timezone">Timezone</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#timezone ServiceEventRule#timezone}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.weekdays">Weekdays</a></code> | <code>*[]*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#weekdays ServiceEventRule#weekdays}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.duration">Duration</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#duration \| ServiceEventRule#duration}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.startTime">StartTime</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time \| ServiceEventRule#start_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.timezone">Timezone</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#timezone \| ServiceEventRule#timezone}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeekly.property.weekdays">Weekdays</a></code> | <code>*[]*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#weekdays \| ServiceEventRule#weekdays}. |
 
 ---
 
@@ -1931,7 +1933,7 @@ Duration *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#duration ServiceEventRule#duration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#duration | ServiceEventRule#duration}.
 
 ---
 
@@ -1943,7 +1945,7 @@ StartTime *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time ServiceEventRule#start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#start_time | ServiceEventRule#start_time}.
 
 ---
 
@@ -1955,7 +1957,7 @@ Timezone *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#timezone ServiceEventRule#timezone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#timezone | ServiceEventRule#timezone}.
 
 ---
 
@@ -1967,7 +1969,7 @@ Weekdays *[]*f64
 
 - *Type:* *[]*f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#weekdays ServiceEventRule#weekdays}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#weekdays | ServiceEventRule#weekdays}.
 
 ---
 
@@ -1989,9 +1991,9 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariable.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#name ServiceEventRule#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariable.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#name \| ServiceEventRule#name}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariable.property.parameters">Parameters</a></code> | <code>interface{}</code> | parameters block. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariable.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#type ServiceEventRule#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariable.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#type \| ServiceEventRule#type}. |
 
 ---
 
@@ -2003,7 +2005,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#name ServiceEventRule#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#name | ServiceEventRule#name}.
 
 ---
 
@@ -2017,7 +2019,7 @@ Parameters interface{}
 
 parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#parameters ServiceEventRule#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#parameters | ServiceEventRule#parameters}
 
 ---
 
@@ -2029,7 +2031,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#type ServiceEventRule#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#type | ServiceEventRule#type}.
 
 ---
 
@@ -2050,8 +2052,8 @@ import "github.com/cdktn-io/cdktn-provider-pagerduty-go/pagerduty/v18/serviceeve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParameters.property.path">Path</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path ServiceEventRule#path}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParameters.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParameters.property.path">Path</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path \| ServiceEventRule#path}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParameters.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value \| ServiceEventRule#value}. |
 
 ---
 
@@ -2063,7 +2065,7 @@ Path *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path ServiceEventRule#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#path | ServiceEventRule#path}.
 
 ---
 
@@ -2075,13 +2077,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value ServiceEventRule#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_event_rule#value | ServiceEventRule#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServiceEventRuleActionsAnnotateList <a name="ServiceEventRuleActionsAnnotateList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsAnnotateList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsAnnotateList.Initializer"></a>
 
@@ -2242,6 +2246,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsAnnotateOutputReference <a name="ServiceEventRuleActionsAnnotateOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsAnnotateOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsAnnotateOutputReference.Initializer"></a>
 
@@ -2539,6 +2545,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleActionsEventActionList <a name="ServiceEventRuleActionsEventActionList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsEventActionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsEventActionList.Initializer"></a>
 
 ```go
@@ -2698,6 +2706,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsEventActionOutputReference <a name="ServiceEventRuleActionsEventActionOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsEventActionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsEventActionOutputReference.Initializer"></a>
 
@@ -2995,6 +3005,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleActionsExtractionsList <a name="ServiceEventRuleActionsExtractionsList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractionsList.Initializer"></a>
 
 ```go
@@ -3154,6 +3166,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsExtractionsOutputReference <a name="ServiceEventRuleActionsExtractionsOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsExtractionsOutputReference.Initializer"></a>
 
@@ -3537,6 +3551,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsOutputReference <a name="ServiceEventRuleActionsOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsOutputReference.Initializer"></a>
 
@@ -4081,6 +4097,8 @@ func InternalValue() ServiceEventRuleActions
 
 ### ServiceEventRuleActionsPriorityList <a name="ServiceEventRuleActionsPriorityList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsPriorityList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsPriorityList.Initializer"></a>
 
 ```go
@@ -4240,6 +4258,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsPriorityOutputReference <a name="ServiceEventRuleActionsPriorityOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsPriorityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsPriorityOutputReference.Initializer"></a>
 
@@ -4537,6 +4557,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleActionsSeverityList <a name="ServiceEventRuleActionsSeverityList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSeverityList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSeverityList.Initializer"></a>
 
 ```go
@@ -4696,6 +4718,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsSeverityOutputReference <a name="ServiceEventRuleActionsSeverityOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSeverityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSeverityOutputReference.Initializer"></a>
 
@@ -4993,6 +5017,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleActionsSuppressList <a name="ServiceEventRuleActionsSuppressList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppressList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppressList.Initializer"></a>
 
 ```go
@@ -5152,6 +5178,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsSuppressOutputReference <a name="ServiceEventRuleActionsSuppressOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppressOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuppressOutputReference.Initializer"></a>
 
@@ -5536,6 +5564,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleActionsSuspendList <a name="ServiceEventRuleActionsSuspendList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuspendList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuspendList.Initializer"></a>
 
 ```go
@@ -5695,6 +5725,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleActionsSuspendOutputReference <a name="ServiceEventRuleActionsSuspendOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuspendOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleActionsSuspendOutputReference.Initializer"></a>
 
@@ -5991,6 +6023,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleConditionsOutputReference <a name="ServiceEventRuleConditionsOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsOutputReference.Initializer"></a>
 
@@ -6312,6 +6346,8 @@ func InternalValue() ServiceEventRuleConditions
 
 ### ServiceEventRuleConditionsSubconditionsList <a name="ServiceEventRuleConditionsSubconditionsList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsList.Initializer"></a>
 
 ```go
@@ -6471,6 +6507,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleConditionsSubconditionsOutputReference <a name="ServiceEventRuleConditionsSubconditionsOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsOutputReference.Initializer"></a>
 
@@ -6810,6 +6848,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleConditionsSubconditionsParameterList <a name="ServiceEventRuleConditionsSubconditionsParameterList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameterList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameterList.Initializer"></a>
 
 ```go
@@ -6969,6 +7009,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleConditionsSubconditionsParameterOutputReference <a name="ServiceEventRuleConditionsSubconditionsParameterOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameterOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleConditionsSubconditionsParameterOutputReference.Initializer"></a>
 
@@ -7295,6 +7337,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleTimeFrameActiveBetweenList <a name="ServiceEventRuleTimeFrameActiveBetweenList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetweenList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetweenList.Initializer"></a>
 
 ```go
@@ -7454,6 +7498,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleTimeFrameActiveBetweenOutputReference <a name="ServiceEventRuleTimeFrameActiveBetweenOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetweenOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameActiveBetweenOutputReference.Initializer"></a>
 
@@ -7779,6 +7825,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleTimeFrameOutputReference <a name="ServiceEventRuleTimeFrameOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameOutputReference.Initializer"></a>
 
@@ -8113,6 +8161,8 @@ func InternalValue() ServiceEventRuleTimeFrame
 
 ### ServiceEventRuleTimeFrameScheduledWeeklyList <a name="ServiceEventRuleTimeFrameScheduledWeeklyList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeeklyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeeklyList.Initializer"></a>
 
 ```go
@@ -8272,6 +8322,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleTimeFrameScheduledWeeklyOutputReference <a name="ServiceEventRuleTimeFrameScheduledWeeklyOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeeklyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleTimeFrameScheduledWeeklyOutputReference.Initializer"></a>
 
@@ -8656,6 +8708,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleVariableList <a name="ServiceEventRuleVariableList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableList.Initializer"></a>
 
 ```go
@@ -8815,6 +8869,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleVariableOutputReference <a name="ServiceEventRuleVariableOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableOutputReference.Initializer"></a>
 
@@ -9183,6 +9239,8 @@ func InternalValue() interface{}
 
 ### ServiceEventRuleVariableParametersList <a name="ServiceEventRuleVariableParametersList" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParametersList.Initializer"></a>
 
 ```go
@@ -9342,6 +9400,8 @@ func InternalValue() interface{}
 
 
 ### ServiceEventRuleVariableParametersOutputReference <a name="ServiceEventRuleVariableParametersOutputReference" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceEventRule.ServiceEventRuleVariableParametersOutputReference.Initializer"></a>
 

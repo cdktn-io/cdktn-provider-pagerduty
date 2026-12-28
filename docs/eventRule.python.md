@@ -4,7 +4,9 @@
 
 ### EventRule <a name="EventRule" id="@cdktn/provider-pagerduty.eventRule.EventRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule pagerduty_event_rule}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule | pagerduty_event_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.eventRule.EventRule.Initializer"></a>
 
@@ -39,10 +41,10 @@ eventRule.EventRule(
 | <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.actionJson">action_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json EventRule#action_json}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.conditionJson">condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json EventRule#condition_json}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.advancedConditionJson">advanced_condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json EventRule#advanced_condition_json}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id EventRule#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.actionJson">action_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json \| EventRule#action_json}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.conditionJson">condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json \| EventRule#condition_json}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.advancedConditionJson">advanced_condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json \| EventRule#advanced_condition_json}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRule.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id \| EventRule#id}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json EventRule#action_json}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json | EventRule#action_json}.
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json EventRule#condition_json}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json | EventRule#condition_json}.
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json EventRule#advanced_condition_json}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json | EventRule#advanced_condition_json}.
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pager
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id EventRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id | EventRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -687,7 +689,7 @@ The construct id used in the generated config for the EventRule to import.
 
 The id of the existing EventRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1014,10 +1016,10 @@ eventRule.EventRuleConfig(
 | <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.actionJson">action_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json EventRule#action_json}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.conditionJson">condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json EventRule#condition_json}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.advancedConditionJson">advanced_condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json EventRule#advanced_condition_json}. |
-| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id EventRule#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.actionJson">action_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json \| EventRule#action_json}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.conditionJson">condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json \| EventRule#condition_json}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.advancedConditionJson">advanced_condition_json</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json \| EventRule#advanced_condition_json}. |
+| <code><a href="#@cdktn/provider-pagerduty.eventRule.EventRuleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id \| EventRule#id}. |
 
 ---
 
@@ -1099,7 +1101,7 @@ action_json: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json EventRule#action_json}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#action_json | EventRule#action_json}.
 
 ---
 
@@ -1111,7 +1113,7 @@ condition_json: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json EventRule#condition_json}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#condition_json | EventRule#condition_json}.
 
 ---
 
@@ -1123,7 +1125,7 @@ advanced_condition_json: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json EventRule#advanced_condition_json}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#advanced_condition_json | EventRule#advanced_condition_json}.
 
 ---
 
@@ -1135,7 +1137,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id EventRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/event_rule#id | EventRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

@@ -4,7 +4,9 @@
 
 ### Service <a name="Service" id="@cdktn/provider-pagerduty.service.Service"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service pagerduty_service}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service | pagerduty_service}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.Service.Initializer"></a>
 
@@ -680,7 +682,7 @@ The construct id used in the generated config for the Service to import.
 
 The id of the existing Service that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1278,7 +1280,7 @@ new ServiceAlertGroupingParameters {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParameters.property.config">Config</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig">ServiceAlertGroupingParametersConfig</a></code> | config block. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParameters.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParameters.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
 
 ---
 
@@ -1292,7 +1294,7 @@ public ServiceAlertGroupingParametersConfig Config { get; set; }
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#config Service#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#config | Service#config}
 
 ---
 
@@ -1304,7 +1306,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
@@ -1327,10 +1329,10 @@ new ServiceAlertGroupingParametersConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.aggregate">Aggregate</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#aggregate Service#aggregate}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.fields">Fields</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#fields Service#fields}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.timeout">Timeout</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout Service#timeout}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.timeWindow">TimeWindow</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_window Service#time_window}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.aggregate">Aggregate</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#aggregate \| Service#aggregate}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.fields">Fields</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#fields \| Service#fields}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.timeout">Timeout</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout \| Service#timeout}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfig.property.timeWindow">TimeWindow</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_window \| Service#time_window}. |
 
 ---
 
@@ -1342,7 +1344,7 @@ public string Aggregate { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#aggregate Service#aggregate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#aggregate | Service#aggregate}.
 
 ---
 
@@ -1354,7 +1356,7 @@ public string[] Fields { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#fields Service#fields}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#fields | Service#fields}.
 
 ---
 
@@ -1366,7 +1368,7 @@ public double Timeout { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout Service#timeout}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout | Service#timeout}.
 
 ---
 
@@ -1378,7 +1380,7 @@ public double TimeWindow { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_window Service#time_window}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_window | Service#time_window}.
 
 ---
 
@@ -1399,8 +1401,8 @@ new ServiceAutoPauseNotificationsParameters {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParameters.property.enabled">Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#enabled Service#enabled}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParameters.property.timeout">Timeout</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout Service#timeout}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParameters.property.enabled">Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#enabled \| Service#enabled}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParameters.property.timeout">Timeout</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout \| Service#timeout}. |
 
 ---
 
@@ -1412,7 +1414,7 @@ public bool|IResolvable Enabled { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#enabled Service#enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#enabled | Service#enabled}.
 
 ---
 
@@ -1424,7 +1426,7 @@ public double Timeout { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout Service#timeout}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#timeout | Service#timeout}.
 
 ---
 
@@ -1472,19 +1474,19 @@ new ServiceConfig {
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.escalationPolicy">EscalationPolicy</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#escalation_policy Service#escalation_policy}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name Service#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.acknowledgementTimeout">AcknowledgementTimeout</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#acknowledgement_timeout Service#acknowledgement_timeout}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertCreation">AlertCreation</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_creation Service#alert_creation}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertGrouping">AlertGrouping</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping Service#alert_grouping}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.escalationPolicy">EscalationPolicy</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#escalation_policy \| Service#escalation_policy}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name \| Service#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.acknowledgementTimeout">AcknowledgementTimeout</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#acknowledgement_timeout \| Service#acknowledgement_timeout}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertCreation">AlertCreation</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_creation \| Service#alert_creation}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertGrouping">AlertGrouping</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping \| Service#alert_grouping}. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertGroupingParameters">AlertGroupingParameters</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceAlertGroupingParameters">ServiceAlertGroupingParameters</a></code> | alert_grouping_parameters block. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertGroupingTimeout">AlertGroupingTimeout</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping_timeout Service#alert_grouping_timeout}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.alertGroupingTimeout">AlertGroupingTimeout</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping_timeout \| Service#alert_grouping_timeout}. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.autoPauseNotificationsParameters">AutoPauseNotificationsParameters</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParameters">ServiceAutoPauseNotificationsParameters</a></code> | auto_pause_notifications_parameters block. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.autoResolveTimeout">AutoResolveTimeout</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#auto_resolve_timeout Service#auto_resolve_timeout}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#description Service#description}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#id Service#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.autoResolveTimeout">AutoResolveTimeout</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#auto_resolve_timeout \| Service#auto_resolve_timeout}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#description \| Service#description}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#id \| Service#id}. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.incidentUrgencyRule">IncidentUrgencyRule</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule">ServiceIncidentUrgencyRule</a></code> | incident_urgency_rule block. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.responsePlay">ResponsePlay</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#response_play Service#response_play}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.responsePlay">ResponsePlay</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#response_play \| Service#response_play}. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.scheduledActions">ScheduledActions</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActions">ServiceScheduledActions</a>[]</code> | scheduled_actions block. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceConfig.property.supportHours">SupportHours</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours">ServiceSupportHours</a></code> | support_hours block. |
 
@@ -1568,7 +1570,7 @@ public string EscalationPolicy { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#escalation_policy Service#escalation_policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#escalation_policy | Service#escalation_policy}.
 
 ---
 
@@ -1580,7 +1582,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name Service#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name | Service#name}.
 
 ---
 
@@ -1592,7 +1594,7 @@ public string AcknowledgementTimeout { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#acknowledgement_timeout Service#acknowledgement_timeout}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#acknowledgement_timeout | Service#acknowledgement_timeout}.
 
 ---
 
@@ -1604,7 +1606,7 @@ public string AlertCreation { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_creation Service#alert_creation}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_creation | Service#alert_creation}.
 
 ---
 
@@ -1616,7 +1618,7 @@ public string AlertGrouping { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping Service#alert_grouping}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping | Service#alert_grouping}.
 
 ---
 
@@ -1630,7 +1632,7 @@ public ServiceAlertGroupingParameters AlertGroupingParameters { get; set; }
 
 alert_grouping_parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping_parameters Service#alert_grouping_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping_parameters | Service#alert_grouping_parameters}
 
 ---
 
@@ -1642,7 +1644,7 @@ public string AlertGroupingTimeout { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping_timeout Service#alert_grouping_timeout}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#alert_grouping_timeout | Service#alert_grouping_timeout}.
 
 ---
 
@@ -1656,7 +1658,7 @@ public ServiceAutoPauseNotificationsParameters AutoPauseNotificationsParameters 
 
 auto_pause_notifications_parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#auto_pause_notifications_parameters Service#auto_pause_notifications_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#auto_pause_notifications_parameters | Service#auto_pause_notifications_parameters}
 
 ---
 
@@ -1668,7 +1670,7 @@ public string AutoResolveTimeout { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#auto_resolve_timeout Service#auto_resolve_timeout}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#auto_resolve_timeout | Service#auto_resolve_timeout}.
 
 ---
 
@@ -1680,7 +1682,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#description Service#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#description | Service#description}.
 
 ---
 
@@ -1692,7 +1694,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#id Service#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#id | Service#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1709,7 +1711,7 @@ public ServiceIncidentUrgencyRule IncidentUrgencyRule { get; set; }
 
 incident_urgency_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#incident_urgency_rule Service#incident_urgency_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#incident_urgency_rule | Service#incident_urgency_rule}
 
 ---
 
@@ -1721,7 +1723,7 @@ public string ResponsePlay { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#response_play Service#response_play}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#response_play | Service#response_play}.
 
 ---
 
@@ -1735,7 +1737,7 @@ public IResolvable|ServiceScheduledActions[] ScheduledActions { get; set; }
 
 scheduled_actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#scheduled_actions Service#scheduled_actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#scheduled_actions | Service#scheduled_actions}
 
 ---
 
@@ -1749,7 +1751,7 @@ public ServiceSupportHours SupportHours { get; set; }
 
 support_hours block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#support_hours Service#support_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#support_hours | Service#support_hours}
 
 ---
 
@@ -1772,10 +1774,10 @@ new ServiceIncidentUrgencyRule {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule.property.duringSupportHours">DuringSupportHours</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHours">ServiceIncidentUrgencyRuleDuringSupportHours</a></code> | during_support_hours block. |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule.property.outsideSupportHours">OutsideSupportHours</a></code> | <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHours">ServiceIncidentUrgencyRuleOutsideSupportHours</a></code> | outside_support_hours block. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule.property.urgency">Urgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency Service#urgency}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRule.property.urgency">Urgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency \| Service#urgency}. |
 
 ---
 
@@ -1787,7 +1789,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
@@ -1801,7 +1803,7 @@ public ServiceIncidentUrgencyRuleDuringSupportHours DuringSupportHours { get; se
 
 during_support_hours block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#during_support_hours Service#during_support_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#during_support_hours | Service#during_support_hours}
 
 ---
 
@@ -1815,7 +1817,7 @@ public ServiceIncidentUrgencyRuleOutsideSupportHours OutsideSupportHours { get; 
 
 outside_support_hours block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#outside_support_hours Service#outside_support_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#outside_support_hours | Service#outside_support_hours}
 
 ---
 
@@ -1827,7 +1829,7 @@ public string Urgency { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency Service#urgency}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency | Service#urgency}.
 
 ---
 
@@ -1848,8 +1850,8 @@ new ServiceIncidentUrgencyRuleDuringSupportHours {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHours.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHours.property.urgency">Urgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency Service#urgency}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHours.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHours.property.urgency">Urgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency \| Service#urgency}. |
 
 ---
 
@@ -1861,7 +1863,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
@@ -1873,7 +1875,7 @@ public string Urgency { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency Service#urgency}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency | Service#urgency}.
 
 ---
 
@@ -1894,8 +1896,8 @@ new ServiceIncidentUrgencyRuleOutsideSupportHours {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHours.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHours.property.urgency">Urgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency Service#urgency}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHours.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHours.property.urgency">Urgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency \| Service#urgency}. |
 
 ---
 
@@ -1907,7 +1909,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
@@ -1919,7 +1921,7 @@ public string Urgency { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency Service#urgency}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#urgency | Service#urgency}.
 
 ---
 
@@ -1942,8 +1944,8 @@ new ServiceScheduledActions {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActions.property.at">At</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActionsAt">ServiceScheduledActionsAt</a>[]</code> | at block. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActions.property.toUrgency">ToUrgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#to_urgency Service#to_urgency}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActions.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActions.property.toUrgency">ToUrgency</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#to_urgency \| Service#to_urgency}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActions.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
 
 ---
 
@@ -1957,7 +1959,7 @@ public IResolvable|ServiceScheduledActionsAt[] At { get; set; }
 
 at block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#at Service#at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#at | Service#at}
 
 ---
 
@@ -1969,7 +1971,7 @@ public string ToUrgency { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#to_urgency Service#to_urgency}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#to_urgency | Service#to_urgency}.
 
 ---
 
@@ -1981,7 +1983,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
@@ -2002,8 +2004,8 @@ new ServiceScheduledActionsAt {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActionsAt.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name Service#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActionsAt.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActionsAt.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name \| Service#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceScheduledActionsAt.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
 
 ---
 
@@ -2015,7 +2017,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name Service#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#name | Service#name}.
 
 ---
 
@@ -2027,7 +2029,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
@@ -2051,11 +2053,11 @@ new ServiceSupportHours {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.daysOfWeek">DaysOfWeek</a></code> | <code>double[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#days_of_week Service#days_of_week}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.endTime">EndTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#end_time Service#end_time}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.startTime">StartTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#start_time Service#start_time}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.timeZone">TimeZone</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_zone Service#time_zone}. |
-| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.daysOfWeek">DaysOfWeek</a></code> | <code>double[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#days_of_week \| Service#days_of_week}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.endTime">EndTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#end_time \| Service#end_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.startTime">StartTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#start_time \| Service#start_time}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.timeZone">TimeZone</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_zone \| Service#time_zone}. |
+| <code><a href="#@cdktn/provider-pagerduty.service.ServiceSupportHours.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type \| Service#type}. |
 
 ---
 
@@ -2067,7 +2069,7 @@ public double[] DaysOfWeek { get; set; }
 
 - *Type:* double[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#days_of_week Service#days_of_week}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#days_of_week | Service#days_of_week}.
 
 ---
 
@@ -2079,7 +2081,7 @@ public string EndTime { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#end_time Service#end_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#end_time | Service#end_time}.
 
 ---
 
@@ -2091,7 +2093,7 @@ public string StartTime { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#start_time Service#start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#start_time | Service#start_time}.
 
 ---
 
@@ -2103,7 +2105,7 @@ public string TimeZone { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_zone Service#time_zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#time_zone | Service#time_zone}.
 
 ---
 
@@ -2115,13 +2117,15 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type Service#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service#type | Service#type}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServiceAlertGroupingParametersConfigOutputReference <a name="ServiceAlertGroupingParametersConfigOutputReference" id="@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersConfigOutputReference.Initializer"></a>
 
@@ -2488,6 +2492,8 @@ public ServiceAlertGroupingParametersConfig InternalValue { get; }
 
 ### ServiceAlertGroupingParametersOutputReference <a name="ServiceAlertGroupingParametersOutputReference" id="@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceAlertGroupingParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -2808,6 +2814,8 @@ public ServiceAlertGroupingParameters InternalValue { get; }
 
 ### ServiceAutoPauseNotificationsParametersOutputReference <a name="ServiceAutoPauseNotificationsParametersOutputReference" id="@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceAutoPauseNotificationsParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -3115,6 +3123,8 @@ public ServiceAutoPauseNotificationsParameters InternalValue { get; }
 
 ### ServiceIncidentUrgencyRuleDuringSupportHoursOutputReference <a name="ServiceIncidentUrgencyRuleDuringSupportHoursOutputReference" id="@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHoursOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleDuringSupportHoursOutputReference.Initializer"></a>
 
 ```csharp
@@ -3421,6 +3431,8 @@ public ServiceIncidentUrgencyRuleDuringSupportHours InternalValue { get; }
 
 
 ### ServiceIncidentUrgencyRuleOutputReference <a name="ServiceIncidentUrgencyRuleOutputReference" id="@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutputReference.Initializer"></a>
 
@@ -3806,6 +3818,8 @@ public ServiceIncidentUrgencyRule InternalValue { get; }
 
 ### ServiceIncidentUrgencyRuleOutsideSupportHoursOutputReference <a name="ServiceIncidentUrgencyRuleOutsideSupportHoursOutputReference" id="@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHoursOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceIncidentUrgencyRuleOutsideSupportHoursOutputReference.Initializer"></a>
 
 ```csharp
@@ -4113,6 +4127,8 @@ public ServiceIncidentUrgencyRuleOutsideSupportHours InternalValue { get; }
 
 ### ServiceScheduledActionsAtList <a name="ServiceScheduledActionsAtList" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsAtList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsAtList.Initializer"></a>
 
 ```csharp
@@ -4272,6 +4288,8 @@ public IResolvable|ServiceScheduledActionsAt[] InternalValue { get; }
 
 
 ### ServiceScheduledActionsAtOutputReference <a name="ServiceScheduledActionsAtOutputReference" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsAtOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsAtOutputReference.Initializer"></a>
 
@@ -4598,6 +4616,8 @@ public IResolvable|ServiceScheduledActionsAt InternalValue { get; }
 
 ### ServiceScheduledActionsList <a name="ServiceScheduledActionsList" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsList.Initializer"></a>
 
 ```csharp
@@ -4757,6 +4777,8 @@ public IResolvable|ServiceScheduledActions[] InternalValue { get; }
 
 
 ### ServiceScheduledActionsOutputReference <a name="ServiceScheduledActionsOutputReference" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceScheduledActionsOutputReference.Initializer"></a>
 
@@ -5124,6 +5146,8 @@ public IResolvable|ServiceScheduledActions InternalValue { get; }
 
 
 ### ServiceSupportHoursOutputReference <a name="ServiceSupportHoursOutputReference" id="@cdktn/provider-pagerduty.service.ServiceSupportHoursOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.service.ServiceSupportHoursOutputReference.Initializer"></a>
 

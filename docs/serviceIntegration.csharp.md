@@ -4,7 +4,9 @@
 
 ### ServiceIntegration <a name="ServiceIntegration" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration pagerduty_service_integration}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration | pagerduty_service_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegration.Initializer"></a>
 
@@ -627,7 +629,7 @@ The construct id used in the generated config for the ServiceIntegration to impo
 
 The id of the existing ServiceIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1138,18 +1140,18 @@ new ServiceIntegrationConfig {
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.service">Service</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#service ServiceIntegration#service}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.service">Service</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#service \| ServiceIntegration#service}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailFilter">EmailFilter</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter">ServiceIntegrationEmailFilter</a>[]</code> | email_filter block. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailFilterMode">EmailFilterMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_filter_mode ServiceIntegration#email_filter_mode}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailIncidentCreation">EmailIncidentCreation</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_incident_creation ServiceIntegration#email_incident_creation}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailFilterMode">EmailFilterMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_filter_mode \| ServiceIntegration#email_filter_mode}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailIncidentCreation">EmailIncidentCreation</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_incident_creation \| ServiceIntegration#email_incident_creation}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailParser">EmailParser</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParser">ServiceIntegrationEmailParser</a>[]</code> | email_parser block. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailParsingFallback">EmailParsingFallback</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_parsing_fallback ServiceIntegration#email_parsing_fallback}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#id ServiceIntegration#id}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.integrationEmail">IntegrationEmail</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_email ServiceIntegration#integration_email}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.integrationKey">IntegrationKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_key ServiceIntegration#integration_key}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#name ServiceIntegration#name}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.vendor">Vendor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#vendor ServiceIntegration#vendor}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.emailParsingFallback">EmailParsingFallback</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_parsing_fallback \| ServiceIntegration#email_parsing_fallback}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#id \| ServiceIntegration#id}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.integrationEmail">IntegrationEmail</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_email \| ServiceIntegration#integration_email}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.integrationKey">IntegrationKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_key \| ServiceIntegration#integration_key}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#name \| ServiceIntegration#name}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type \| ServiceIntegration#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationConfig.property.vendor">Vendor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#vendor \| ServiceIntegration#vendor}. |
 
 ---
 
@@ -1231,7 +1233,7 @@ public string Service { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#service ServiceIntegration#service}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#service | ServiceIntegration#service}.
 
 ---
 
@@ -1245,7 +1247,7 @@ public IResolvable|ServiceIntegrationEmailFilter[] EmailFilter { get; set; }
 
 email_filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_filter ServiceIntegration#email_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_filter | ServiceIntegration#email_filter}
 
 ---
 
@@ -1257,7 +1259,7 @@ public string EmailFilterMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_filter_mode ServiceIntegration#email_filter_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_filter_mode | ServiceIntegration#email_filter_mode}.
 
 ---
 
@@ -1269,7 +1271,7 @@ public string EmailIncidentCreation { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_incident_creation ServiceIntegration#email_incident_creation}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_incident_creation | ServiceIntegration#email_incident_creation}.
 
 ---
 
@@ -1283,7 +1285,7 @@ public IResolvable|ServiceIntegrationEmailParser[] EmailParser { get; set; }
 
 email_parser block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_parser ServiceIntegration#email_parser}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_parser | ServiceIntegration#email_parser}
 
 ---
 
@@ -1295,7 +1297,7 @@ public string EmailParsingFallback { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_parsing_fallback ServiceIntegration#email_parsing_fallback}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#email_parsing_fallback | ServiceIntegration#email_parsing_fallback}.
 
 ---
 
@@ -1307,7 +1309,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#id ServiceIntegration#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#id | ServiceIntegration#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1322,7 +1324,7 @@ public string IntegrationEmail { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_email ServiceIntegration#integration_email}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_email | ServiceIntegration#integration_email}.
 
 ---
 
@@ -1334,7 +1336,7 @@ public string IntegrationKey { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_key ServiceIntegration#integration_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#integration_key | ServiceIntegration#integration_key}.
 
 ---
 
@@ -1346,7 +1348,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#name ServiceIntegration#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#name | ServiceIntegration#name}.
 
 ---
 
@@ -1358,7 +1360,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type | ServiceIntegration#type}.
 
 ---
 
@@ -1370,7 +1372,7 @@ public string Vendor { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#vendor ServiceIntegration#vendor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#vendor | ServiceIntegration#vendor}.
 
 ---
 
@@ -1395,12 +1397,12 @@ new ServiceIntegrationEmailFilter {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.bodyMode">BodyMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_mode ServiceIntegration#body_mode}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.bodyRegex">BodyRegex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_regex ServiceIntegration#body_regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.fromEmailMode">FromEmailMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_mode ServiceIntegration#from_email_mode}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.fromEmailRegex">FromEmailRegex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_regex ServiceIntegration#from_email_regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.subjectMode">SubjectMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_mode ServiceIntegration#subject_mode}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.subjectRegex">SubjectRegex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_regex ServiceIntegration#subject_regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.bodyMode">BodyMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_mode \| ServiceIntegration#body_mode}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.bodyRegex">BodyRegex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_regex \| ServiceIntegration#body_regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.fromEmailMode">FromEmailMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_mode \| ServiceIntegration#from_email_mode}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.fromEmailRegex">FromEmailRegex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_regex \| ServiceIntegration#from_email_regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.subjectMode">SubjectMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_mode \| ServiceIntegration#subject_mode}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilter.property.subjectRegex">SubjectRegex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_regex \| ServiceIntegration#subject_regex}. |
 
 ---
 
@@ -1412,7 +1414,7 @@ public string BodyMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_mode ServiceIntegration#body_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_mode | ServiceIntegration#body_mode}.
 
 ---
 
@@ -1424,7 +1426,7 @@ public string BodyRegex { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_regex ServiceIntegration#body_regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#body_regex | ServiceIntegration#body_regex}.
 
 ---
 
@@ -1436,7 +1438,7 @@ public string FromEmailMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_mode ServiceIntegration#from_email_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_mode | ServiceIntegration#from_email_mode}.
 
 ---
 
@@ -1448,7 +1450,7 @@ public string FromEmailRegex { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_regex ServiceIntegration#from_email_regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#from_email_regex | ServiceIntegration#from_email_regex}.
 
 ---
 
@@ -1460,7 +1462,7 @@ public string SubjectMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_mode ServiceIntegration#subject_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_mode | ServiceIntegration#subject_mode}.
 
 ---
 
@@ -1472,7 +1474,7 @@ public string SubjectRegex { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_regex ServiceIntegration#subject_regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#subject_regex | ServiceIntegration#subject_regex}.
 
 ---
 
@@ -1494,7 +1496,7 @@ new ServiceIntegrationEmailParser {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParser.property.action">Action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#action ServiceIntegration#action}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParser.property.action">Action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#action \| ServiceIntegration#action}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParser.property.matchPredicate">MatchPredicate</a></code> | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicate">ServiceIntegrationEmailParserMatchPredicate</a></code> | match_predicate block. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParser.property.valueExtractor">ValueExtractor</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor">ServiceIntegrationEmailParserValueExtractor</a>[]</code> | value_extractor block. |
 
@@ -1508,7 +1510,7 @@ public string Action { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#action ServiceIntegration#action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#action | ServiceIntegration#action}.
 
 ---
 
@@ -1522,7 +1524,7 @@ public ServiceIntegrationEmailParserMatchPredicate MatchPredicate { get; set; }
 
 match_predicate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#match_predicate ServiceIntegration#match_predicate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#match_predicate | ServiceIntegration#match_predicate}
 
 ---
 
@@ -1536,7 +1538,7 @@ public IResolvable|ServiceIntegrationEmailParserValueExtractor[] ValueExtractor 
 
 value_extractor block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#value_extractor ServiceIntegration#value_extractor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#value_extractor | ServiceIntegration#value_extractor}
 
 ---
 
@@ -1557,7 +1559,7 @@ new ServiceIntegrationEmailParserMatchPredicate {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicate.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicate.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type \| ServiceIntegration#type}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicate.property.predicate">Predicate</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate">ServiceIntegrationEmailParserMatchPredicatePredicate</a>[]</code> | predicate block. |
 
 ---
@@ -1570,7 +1572,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type | ServiceIntegration#type}.
 
 ---
 
@@ -1584,7 +1586,7 @@ public IResolvable|ServiceIntegrationEmailParserMatchPredicatePredicate[] Predic
 
 predicate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#predicate ServiceIntegration#predicate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#predicate | ServiceIntegration#predicate}
 
 ---
 
@@ -1607,9 +1609,9 @@ new ServiceIntegrationEmailParserMatchPredicatePredicate {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.matcher">Matcher</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher ServiceIntegration#matcher}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.part">Part</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part ServiceIntegration#part}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type \| ServiceIntegration#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.matcher">Matcher</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher \| ServiceIntegration#matcher}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.part">Part</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part \| ServiceIntegration#part}. |
 | <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicate.property.predicate">Predicate</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate">ServiceIntegrationEmailParserMatchPredicatePredicatePredicate</a>[]</code> | predicate block. |
 
 ---
@@ -1622,7 +1624,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type | ServiceIntegration#type}.
 
 ---
 
@@ -1634,7 +1636,7 @@ public string Matcher { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher ServiceIntegration#matcher}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher | ServiceIntegration#matcher}.
 
 ---
 
@@ -1646,7 +1648,7 @@ public string Part { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part ServiceIntegration#part}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part | ServiceIntegration#part}.
 
 ---
 
@@ -1660,7 +1662,7 @@ public IResolvable|ServiceIntegrationEmailParserMatchPredicatePredicatePredicate
 
 predicate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#predicate ServiceIntegration#predicate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#predicate | ServiceIntegration#predicate}
 
 ---
 
@@ -1682,9 +1684,9 @@ new ServiceIntegrationEmailParserMatchPredicatePredicatePredicate {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate.property.matcher">Matcher</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher ServiceIntegration#matcher}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate.property.part">Part</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part ServiceIntegration#part}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate.property.matcher">Matcher</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher \| ServiceIntegration#matcher}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate.property.part">Part</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part \| ServiceIntegration#part}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicate.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type \| ServiceIntegration#type}. |
 
 ---
 
@@ -1696,7 +1698,7 @@ public string Matcher { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher ServiceIntegration#matcher}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#matcher | ServiceIntegration#matcher}.
 
 ---
 
@@ -1708,7 +1710,7 @@ public string Part { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part ServiceIntegration#part}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part | ServiceIntegration#part}.
 
 ---
 
@@ -1720,7 +1722,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type | ServiceIntegration#type}.
 
 ---
 
@@ -1745,12 +1747,12 @@ new ServiceIntegrationEmailParserValueExtractor {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.part">Part</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part ServiceIntegration#part}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.valueName">ValueName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#value_name ServiceIntegration#value_name}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.endsBefore">EndsBefore</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#ends_before ServiceIntegration#ends_before}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.regex">Regex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#regex ServiceIntegration#regex}. |
-| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.startsAfter">StartsAfter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#starts_after ServiceIntegration#starts_after}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.part">Part</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part \| ServiceIntegration#part}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.type">Type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type \| ServiceIntegration#type}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.valueName">ValueName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#value_name \| ServiceIntegration#value_name}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.endsBefore">EndsBefore</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#ends_before \| ServiceIntegration#ends_before}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.regex">Regex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#regex \| ServiceIntegration#regex}. |
+| <code><a href="#@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractor.property.startsAfter">StartsAfter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#starts_after \| ServiceIntegration#starts_after}. |
 
 ---
 
@@ -1762,7 +1764,7 @@ public string Part { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part ServiceIntegration#part}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#part | ServiceIntegration#part}.
 
 ---
 
@@ -1774,7 +1776,7 @@ public string Type { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type ServiceIntegration#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#type | ServiceIntegration#type}.
 
 ---
 
@@ -1786,7 +1788,7 @@ public string ValueName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#value_name ServiceIntegration#value_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#value_name | ServiceIntegration#value_name}.
 
 ---
 
@@ -1798,7 +1800,7 @@ public string EndsBefore { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#ends_before ServiceIntegration#ends_before}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#ends_before | ServiceIntegration#ends_before}.
 
 ---
 
@@ -1810,7 +1812,7 @@ public string Regex { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#regex ServiceIntegration#regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#regex | ServiceIntegration#regex}.
 
 ---
 
@@ -1822,13 +1824,15 @@ public string StartsAfter { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#starts_after ServiceIntegration#starts_after}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/pagerduty/pagerduty/3.38.0/docs/resources/service_integration#starts_after | ServiceIntegration#starts_after}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServiceIntegrationEmailFilterList <a name="ServiceIntegrationEmailFilterList" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilterList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilterList.Initializer"></a>
 
@@ -1989,6 +1993,8 @@ public IResolvable|ServiceIntegrationEmailFilter[] InternalValue { get; }
 
 
 ### ServiceIntegrationEmailFilterOutputReference <a name="ServiceIntegrationEmailFilterOutputReference" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailFilterOutputReference.Initializer"></a>
 
@@ -2442,6 +2448,8 @@ public IResolvable|ServiceIntegrationEmailFilter InternalValue { get; }
 
 ### ServiceIntegrationEmailParserList <a name="ServiceIntegrationEmailParserList" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserList.Initializer"></a>
 
 ```csharp
@@ -2601,6 +2609,8 @@ public IResolvable|ServiceIntegrationEmailParser[] InternalValue { get; }
 
 
 ### ServiceIntegrationEmailParserMatchPredicateOutputReference <a name="ServiceIntegrationEmailParserMatchPredicateOutputReference" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicateOutputReference.Initializer"></a>
 
@@ -2915,6 +2925,8 @@ public ServiceIntegrationEmailParserMatchPredicate InternalValue { get; }
 
 ### ServiceIntegrationEmailParserMatchPredicatePredicateList <a name="ServiceIntegrationEmailParserMatchPredicatePredicateList" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicateList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicateList.Initializer"></a>
 
 ```csharp
@@ -3074,6 +3086,8 @@ public IResolvable|ServiceIntegrationEmailParserMatchPredicatePredicate[] Intern
 
 
 ### ServiceIntegrationEmailParserMatchPredicatePredicateOutputReference <a name="ServiceIntegrationEmailParserMatchPredicatePredicateOutputReference" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicateOutputReference.Initializer"></a>
 
@@ -3464,6 +3478,8 @@ public IResolvable|ServiceIntegrationEmailParserMatchPredicatePredicate Internal
 
 ### ServiceIntegrationEmailParserMatchPredicatePredicatePredicateList <a name="ServiceIntegrationEmailParserMatchPredicatePredicatePredicateList" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicateList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicateList.Initializer"></a>
 
 ```csharp
@@ -3623,6 +3639,8 @@ public IResolvable|ServiceIntegrationEmailParserMatchPredicatePredicatePredicate
 
 
 ### ServiceIntegrationEmailParserMatchPredicatePredicatePredicateOutputReference <a name="ServiceIntegrationEmailParserMatchPredicatePredicatePredicateOutputReference" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserMatchPredicatePredicatePredicateOutputReference.Initializer"></a>
 
@@ -3956,6 +3974,8 @@ public IResolvable|ServiceIntegrationEmailParserMatchPredicatePredicatePredicate
 
 
 ### ServiceIntegrationEmailParserOutputReference <a name="ServiceIntegrationEmailParserOutputReference" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserOutputReference.Initializer"></a>
 
@@ -4334,6 +4354,8 @@ public IResolvable|ServiceIntegrationEmailParser InternalValue { get; }
 
 ### ServiceIntegrationEmailParserValueExtractorList <a name="ServiceIntegrationEmailParserValueExtractorList" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractorList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractorList.Initializer"></a>
 
 ```csharp
@@ -4493,6 +4515,8 @@ public IResolvable|ServiceIntegrationEmailParserValueExtractor[] InternalValue {
 
 
 ### ServiceIntegrationEmailParserValueExtractorOutputReference <a name="ServiceIntegrationEmailParserValueExtractorOutputReference" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractorOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-pagerduty.serviceIntegration.ServiceIntegrationEmailParserValueExtractorOutputReference.Initializer"></a>
 
